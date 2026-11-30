@@ -1,0 +1,2205 @@
+{
+  "@@locale": "en",
+  "appTitle": "RapidMart Seller",
+  "commonCancel": "Cancel",
+  "commonSave": "Save",
+  "commonSaving": "Saving…",
+  "commonContinue": "Continue",
+  "commonRetry": "Try again",
+  "commonDone": "Done",
+  "commonEdit": "Edit",
+  "commonDelete": "Delete",
+  "commonClose": "Close",
+  "commonBack": "Back",
+  "commonNext": "Next",
+  "commonSeeAll": "See all",
+  "commonSaved": "Saved",
+  "commonError": "Something went wrong",
+  "commonLoading": "Loading…",
+  "commonOptional": "Optional",
+  "commonToday": "Today",
+  "commonYesterday": "Yesterday",
+  "languageTitle": "Language",
+  "languageSubtitle": "Choose the language for the app. Your store's product names stay as you wrote them.",
+  "languageApplied": "Language updated",
+  "prodTitle": "Products",
+  "prodSnapToList": "Snap to List",
+  "prodAddProduct": "Add product",
+  "prodEditProduct": "Edit product",
+  "prodFilterAll": "All",
+  "prodFilterActive": "Active",
+  "prodFilterOut": "Out",
+  "prodFilterPaused": "Paused",
+  "prodEmptyActiveTitle": "No active products",
+  "prodEmptyActiveBody": "Publish a listing to start selling.",
+  "prodEmptyOutTitle": "Nothing out of stock",
+  "prodEmptyOutBody": "Products that run out will appear here.",
+  "prodEmptyPausedTitle": "No paused products",
+  "prodEmptyPausedBody": "Paused listings will show up in this tab.",
+  "prodEmptyAllTitle": "No products yet",
+  "prodEmptyAllBody": "Add a product manually or use Snap to List to create one from a photo.",
+  "prodLoadFailedTitle": "Couldn't load products",
+  "prodOutOfStock": "Out of stock",
+  "prodStockLeft": "{count} left",
+  "@prodStockLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "prodInStock": "{count} in stock",
+  "@prodInStock": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "prodAiBadge": "AI",
+  "prodStatusActive": "Active",
+  "prodStatusPaused": "Paused",
+  "prodStatusOutOfStock": "Out of stock",
+  "prodStatusDraft": "Draft",
+  "prodAddPhoto": "Add product photo",
+  "prodChangePhoto": "Change",
+  "prodSectionBasics": "Basics",
+  "prodFieldTitle": "Title",
+  "prodFieldTitleHint": "Product name",
+  "prodFieldDescription": "Description",
+  "prodFieldDescriptionHint": "What shoppers should know",
+  "prodSectionPricing": "Pricing",
+  "prodFieldSalePrice": "Sale price",
+  "prodFieldOriginalPrice": "Original price",
+  "prodPricingHelp": "Set an original price higher than the sale price to show a discount.",
+  "prodSectionInventory": "Inventory",
+  "prodFieldStock": "Stock",
+  "prodFieldSku": "SKU",
+  "prodFieldTags": "Tags",
+  "prodFieldTagsHint": "Comma separated, e.g. organic, bestseller",
+  "prodSectionListing": "Listing",
+  "prodFieldStatus": "Status",
+  "prodFieldCategory": "Category",
+  "prodSelectCategoryHint": "Select a category",
+  "prodSelectCategoryTitle": "Select category",
+  "prodNoCategories": "No categories available",
+  "prodSectionOptions": "Variations & add-ons",
+  "prodOptionsHelp": "Use variations for one choice (Size, Color). Use add-ons for extras shoppers can pick together.",
+  "prodAddVariation": "Add variation",
+  "prodAddAddons": "Add add-ons",
+  "prodGroupVariation": "Variation",
+  "prodGroupAddons": "Add-ons",
+  "prodGroupNameHintAddons": "Group name, e.g. Toppings",
+  "prodGroupNameHintVariation": "Group name, e.g. Size",
+  "prodDefaultVariationName": "Size",
+  "prodSingleChoice": "Single choice",
+  "prodMultiChoice": "Multi choice",
+  "prodRequiredForCheckout": "Required for checkout",
+  "prodOptionNameHint": "Option name",
+  "prodOptionValueHint": "Value, e.g. Large",
+  "prodOptionPriceHint": "Price +/-",
+  "prodAddOption": "Add option",
+  "prodSaveProduct": "Save product",
+  "prodErrorOriginalPriceInvalid": "Enter a valid original price, or leave it blank.",
+  "prodErrorOriginalPriceLow": "Original price should be higher than the sale price.",
+  "prodErrorSelectCategory": "Select a category.",
+  "prodSnackCreated": "Product added",
+  "prodSnackUpdated": "Product updated",
+  "snapTitle": "Snap to List",
+  "snapAiBadge": "AI",
+  "snapDiscard": "Discard",
+  "snapPublish": "Publish listing",
+  "snapCamera": "Camera",
+  "snapGallery": "Gallery",
+  "snapAnalyzing": "Analyzing your photo…",
+  "snapAiUnavailable": "Snap to List isn't available yet. Add your product details yourself.",
+  "@snapAiUnavailable": {
+    "description": "Snap to List error when the marketplace has no AI provider set up."
+  },
+  "snapAnalyzingSub": "Writing title, description & price",
+  "snapDraftReady": "Draft generated — review & edit before publishing.",
+  "snapFieldTitle": "Title",
+  "snapFieldCategory": "Category",
+  "snapFieldSuggestedPrice": "Suggested price",
+  "snapFieldDescription": "Description",
+  "snapBenchmark": "Suggested {price} · {percent}% confidence",
+  "@snapBenchmark": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "snapErrorSelectCategory": "Select a category.",
+  "snapPublished": "Listing published",
+  "earnTitle": "Earnings",
+  "earnAvailableBalance": "Available balance",
+  "earnMinimumPayout": "Minimum payout",
+  "earnWithdraw": "Withdraw",
+  "earnPayoutHistory": "Payout history",
+  "earnNoPayouts": "No payouts yet",
+  "earnRequestPayout": "Request payout",
+  "earnSubmitting": "Submitting…",
+  "earnConfirmWithdraw": "Confirm withdraw",
+  "earnPayoutRequestedTitle": "Payout requested",
+  "earnPayoutRequestedBody": "We will process it shortly",
+  "earnInvalidAmount": "Enter a valid amount.",
+  "earnPayoutFallback": "Payout",
+  "earnStatusPending": "Awaiting review",
+  "earnStatusApproved": "Approved",
+  "earnStatusPaid": "Paid",
+  "earnStatusRejected": "Rejected",
+  "earnStatusCancelled": "Cancelled",
+  "revTitle": "Reviews",
+  "revCount": "{count, plural, =1{1 review} other{{count} reviews}}",
+  "@revCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "revFilterAll": "All",
+  "revFilterFiveStar": "5 ★",
+  "revFilterWithPhotos": "With photos",
+  "revEmptyTitle": "No reviews yet",
+  "revEmptyBody": "Customer reviews will show up here once shoppers leave feedback.",
+  "revYouReplied": "You replied",
+  "revReply": "Reply",
+  "revReplyTitle": "Reply to review",
+  "revReplyHint": "Write a thoughtful reply…",
+  "revSendReply": "Send reply",
+  "revReplySentTitle": "Reply sent",
+  "revReplySentBody": "Your reply is live",
+  "revReplyEmpty": "Write a reply first.",
+  "revCustomerFallback": "Customer",
+  "revProductFallback": "Product",
+  "revAgoNow": "Just now",
+  "profStoreFallback": "Store",
+  "profSellerFallback": "Seller",
+  "profStatusActive": "Active seller",
+  "profStatusPending": "Pending review",
+  "profStatusDraft": "Setup incomplete",
+  "profStatusSuspended": "Suspended",
+  "profRating": "Rating",
+  "profOrders": "Orders",
+  "profResponse": "Response",
+  "profResponseHours": "~{hours}h",
+  "@profResponseHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "profResponseMinutes": "~{minutes}m",
+  "@profResponseMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "profSectionStore": "Store",
+  "profSectionAccount": "Account",
+  "profStoreDetails": "Store details",
+  "profReviews": "Reviews",
+  "profAddProduct": "Add product",
+  "profPayoutSettings": "Payout settings",
+  "profDocuments": "Documents",
+  "profSignOut": "Sign out",
+  "profStoreName": "Store name",
+  "profBusinessType": "Business type",
+  "profDescription": "Description",
+  "profStoreNameRequired": "Store name is required.",
+  "profStoreUpdated": "Store details updated",
+  "profCurrentAccount": "Current account {account}",
+  "@profCurrentAccount": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "profAccountHolder": "Account holder",
+  "profBankName": "Bank name",
+  "profBankRequired": "Enter account holder, bank name, and account number.",
+  "profSaveBank": "Save bank account",
+  "profPayoutUpdated": "Payout account updated",
+  "navHome": "Home",
+  "navProducts": "Products",
+  "navOrders": "Orders",
+  "navEarnings": "Earnings",
+  "navProfile": "Profile",
+  "ordTitle": "Orders",
+  "ordStatusNew": "New",
+  "ordStatusPreparing": "Preparing",
+  "ordStatusReady": "Ready",
+  "ordStatusDone": "Done",
+  "ordEmpty": "No orders here",
+  "ordLoadFailed": "Couldn't load orders",
+  "ordActionFailed": "Couldn't update the order. Please try again.",
+  "ordReject": "Reject",
+  "ordAccept": "Accept order",
+  "ordMarkReady": "Mark ready for pickup",
+  "ordFirstItemAndMore": "{count, plural, =1{{title} + 1 more} other{{title} + {count} more}}",
+  "@ordFirstItemAndMore": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordItemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@ordItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordNoItems": "No items",
+  "ordNumber": "Order #{number}",
+  "@ordNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "ordPlacedAgo": "Placed {ago}",
+  "@ordPlacedAgo": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "ordItemsHeader": "Items · {count}",
+  "@ordItemsHeader": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordQtyTimesPrice": "Qty {qty} × {price}",
+  "@ordQtyTimesPrice": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "ordSummary": "Summary",
+  "ordSubtotal": "Subtotal",
+  "ordDelivery": "Delivery",
+  "ordFree": "Free",
+  "ordDiscount": "Discount",
+  "ordTotal": "Total",
+  "ordFulfilment": "Fulfilment",
+  "ordRiderAfterAccept": "Rider assigned after you accept",
+  "ordRiderPending": "Waiting for a rider to be assigned",
+  "ordRiderAssigned": "Rider: {name}",
+  "@ordRiderAssigned": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "ordPaymentCash": "Cash on delivery",
+  "ordPaymentCard": "Card",
+  "ordPaymentWallet": "Wallet",
+  "ordPaymentPrepaid": "Prepaid",
+  "ordCustomerFallback": "Customer",
+  "ordTimeJustNow": "Just now",
+  "ordTimeMinutesAgo": "{count, plural, other{{count}m ago}}",
+  "@ordTimeMinutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordTimeHoursAgo": "{count, plural, other{{count}h ago}}",
+  "@ordTimeHoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordTimeDaysAgo": "{count, plural, other{{count}d ago}}",
+  "@ordTimeDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashGreetingMorning": "Good morning",
+  "dashGreetingAfternoon": "Good afternoon",
+  "dashGreetingEvening": "Good evening",
+  "dashStoreFallback": "Store",
+  "dashOrdersToday": "Orders today",
+  "dashActiveListings": "Active listings",
+  "dashPending": "Pending",
+  "dashInsightsBadge": "STORE INSIGHT",
+  "dashInsightPendingTitle": "Orders waiting",
+  "dashInsightPendingBody": "{count, plural, =1{You have 1 new order to accept.} other{You have {count} new orders to accept.}}",
+  "@dashInsightPendingBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashInsightLowStockTitle": "Low stock alert",
+  "dashInsightLowStockBody": "{count, plural, =1{1 listing is at 5 units or fewer — restock soon.} other{{count} listings are at 5 units or fewer — restock soon.}}",
+  "@dashInsightLowStockBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashInsightGoodDayTitle": "Solid day so far",
+  "dashInsightGoodDayBody": "{count, plural, =1{You've received 1 order today. Keep listings fresh.} other{You've received {count} orders today. Keep listings fresh.}}",
+  "@dashInsightGoodDayBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashInsightReadyTitle": "Ready for orders",
+  "dashInsightReadyBody": "No pending orders. Check stock and Snap to List to grow your catalog.",
+  "dashReviewOrders": "Review orders",
+  "dashRestock": "Restock",
+  "dashLowStockCount": "{count, plural, =1{1 product low on stock} other{{count} products low on stock}}",
+  "@dashLowStockCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashLowStockItem": "{name} · {count} left",
+  "@dashLowStockItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashRecentOrders": "Recent orders",
+  "dashNoOrdersTitle": "No orders yet",
+  "dashNoOrdersBody": "When shoppers place an order, it will show up here.",
+  "dashAddProducts": "Add products",
+  "dashLoadFailed": "Couldn't load your dashboard",
+  "notifTitle": "Notifications",
+  "notifMarkAllRead": "Mark all read",
+  "notifEmptyTitle": "No notifications yet",
+  "notifEmptyBody": "New orders and important updates will show up here.",
+  "notifFallbackTitle": "Notification",
+  "notifNewOrderTitle": "New order received",
+  "notifNewOrderBody": "Order #{number} · {amount}",
+  "@notifNewOrderBody": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifChannelName": "Order Notifications",
+  "notifChannelDescription": "Notifications for new seller orders",
+  "onbPhoneHeroBody": "List with a photo, reach shoppers near you, and get paid fast.",
+  "onbOtpHeroTitle": "Enter the code",
+  "onbOtpHeroBody": "We sent a 6-digit code to {phone}.",
+  "@onbOtpHeroBody": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "onbPhoneFormTitle": "Enter your phone",
+  "onbPhoneFormSubtitle": "We'll text you a 6-digit code to verify.",
+  "onbPleaseWait": "Please wait…",
+  "onbOrContinueWith": "or continue with",
+  "onbOtpFormTitle": "Verification code",
+  "onbOtpFormSubtitle": "Enter the 6-digit code we texted you.",
+  "onbVerifying": "Verifying…",
+  "onbVerifyAndContinue": "Verify & continue",
+  "onbLegalJoiner": " & ",
+  "onbSellerTerms": "Seller Terms",
+  "onbPrivacyPolicy": "Privacy Policy",
+  "onbAgreeJoiner": " and ",
+  "onbSearchCountry": "Search country",
+  "onbInvalidPhoneForCountry": "Enter a valid phone number for {country}.",
+  "@onbInvalidPhoneForCountry": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "onbEnterOtp": "Enter the 6-digit code.",
+  "onbCreateTitle": "Create your account",
+  "onbCreateSubtitle": "A few details about you — you'll set up your store next.",
+  "onbFullName": "Full name",
+  "onbEmail": "Email",
+  "onbPhone": "Phone",
+  "onbVerifiedPhone": "Verified phone",
+  "onbVerified": "Verified",
+  "onbCreateAccountContinue": "Create account & continue",
+  "onbErrFullName": "Enter your full name.",
+  "onbErrAgreeTerms": "Please agree to Seller Terms & Privacy Policy.",
+  "onbStepOf": "STEP {step} OF {total}",
+  "@onbStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onbStepDetails": "Details",
+  "onbStepDocuments": "Documents",
+  "onbStepReview": "Review",
+  "onbBizTitle": "Tell us about your store",
+  "onbBizSubtitle": "This is what shoppers will see on your storefront.",
+  "onbStoreName": "Store name",
+  "onbCategory": "Category",
+  "onbBusinessType": "Business type",
+  "onbTypeIndividual": "Individual",
+  "onbTypeRegistered": "Registered business",
+  "onbPickupAddress": "Pickup address",
+  "onbAddressHint": "Street, city",
+  "onbShortBio": "Short bio",
+  "onbBioHint": "Describe your store",
+  "onbContinueToDocuments": "Continue to documents",
+  "onbErrStoreName": "Enter your store name.",
+  "onbErrCategory": "Select a category.",
+  "onbErrAddressMissing": "Search and select a pickup address.",
+  "onbErrAddressPick": "Pick an address from the suggestions.",
+  "onbDocsTitle": "Verify your identity",
+  "onbDocGovId": "Government ID",
+  "onbDocGovIdDone": "Identity document · uploaded",
+  "onbBadgeUploaded": "Uploaded",
+  "onbUpload": "Upload",
+  "onbDocSelfie": "Selfie check",
+  "onbDocSelfieDone": "Selfie · uploaded",
+  "onbDocSelfieHint": "Take a selfie with your camera",
+  "onbStart": "Start",
+  "onbDocRegistration": "Business registration",
+  "onbDocRegistrationDone": "Business license · uploaded",
+  "onbDocRegistrationHint": "Photo of your license · required",
+  "onbDocBank": "Bank account",
+  "onbDocBankHint": "For payouts · required",
+  "onbAdd": "Add",
+  "onbAccountHolder": "Account holder",
+  "onbBankName": "Bank name",
+  "onbSaveBank": "Save bank account",
+  "onbDocsEncrypted": "Your documents are encrypted and used only for verification — never shown on your storefront.",
+  "onbSubmitting": "Submitting…",
+  "onbSubmitForReview": "Submit for review",
+  "onbErrBankFields": "Enter account holder, bank name, and account number.",
+  "onbErrDocsIncomplete": "Upload ID, take a selfie, upload business registration, and add a bank account to continue.",
+  "onbReviewTitle": "We're verifying your account",
+  "onbReviewBody": "Your documents are with our team. We'll notify you the moment you're approved.",
+  "onbReviewEta": "Usually within 1–2 business days",
+  "onbProgress": "PROGRESS",
+  "onbStepDetailsSubmitted": "Details submitted",
+  "onbStepDetailsSubmittedSub": "Store profile complete",
+  "onbStepDocsReceived": "Documents received",
+  "onbStepDocsReceivedSub": "ID & bank details uploaded",
+  "onbStepUnderReview": "Under review",
+  "onbStepUnderReviewSub": "Our team is verifying your documents",
+  "onbStepActivated": "Account activated",
+  "onbStepActivatedSub": "Go live & start receiving orders",
+  "onbStepNow": "Now",
+  "onbStepReady": "Ready",
+  "onbStepReviewPassed": "Review passed",
+  "onbStepReviewPassedSub": "Your documents are verified",
+  "onbApprovedTitle": "You're approved!",
+  "onbApprovedBody": "Your store is ready to go live. Taking you there now.",
+  "onbChecking": "Checking…",
+  "onbRefreshStatus": "Refresh status",
+  "authInvalidPhone": "Enter a valid phone number.",
+  "authInvalidCode": "That code is incorrect. Try again.",
+  "authCodeExpired": "This code expired. Request a new one.",
+  "authTooManyRequests": "Too many attempts. Try again later.",
+  "authSignInCancelled": "Sign-in was cancelled.",
+  "authAccountExistsDifferentCredential": "This account already exists with a different sign-in method.",
+  "authVerificationUnavailable": "Phone verification is unavailable right now. Please try again later.",
+  "authSignInUnavailable": "Sign-in isn't available right now. Please try again later.",
+  "authFailed": "Authentication failed.",
+  "authSessionInvalid": "We couldn't verify your sign-in. Please try again.",
+  "authPhoneUsedByCustomer": "This phone number is used for a customer account. Use a different number to register as a seller.",
+  "authPhoneUsedByDelivery": "This phone number is used for a delivery account. Use a different number to register as a seller.",
+  "authPhoneDifferentAccountType": "This phone number is already registered with a different account type.",
+  "authPhoneVerificationFailed": "Phone verification failed.",
+  "authGoogleCancelled": "Google sign-in was cancelled.",
+  "snapFieldStock": "Stock",
+  "snapStockHint": "How many do you have?",
+  "snapChooseCategory": "Choose a category",
+  "snapErrorStock": "Enter how many you have in stock.",
+  "snapNoCategories": "Categories couldn't load. Check your connection and try again.",
+  "earnLoadFailedTitle": "Couldn't load your earnings",
+  "earnNet30Days": "Net · last 30 days",
+  "earnPendingPayouts": "Payouts in progress",
+  "earnClearing": "Clearing",
+  "earnClearingHint": "Earnings become available to withdraw {days, plural, =1{1 day} other{{days} days}} after delivery.",
+  "@earnClearingHint": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "earnPayoutSchedule": "Payout schedule: {cycle}",
+  "@earnPayoutSchedule": {
+    "placeholders": {
+      "cycle": {
+        "type": "String"
+      }
+    }
+  },
+  "earnCycleManual": "on request",
+  "earnCycleWeekly": "weekly",
+  "earnCycleBiweekly": "every 2 weeks",
+  "earnCycleMonthly": "monthly",
+  "earnBelowMinimumNotice": "You need at least {minimum} available to withdraw.",
+  "@earnBelowMinimumNotice": {
+    "placeholders": {
+      "minimum": {
+        "type": "String"
+      }
+    }
+  },
+  "earnNothingToWithdraw": "Nothing available to withdraw yet.",
+  "earnWithdrawAvailable": "Available to withdraw: {available}",
+  "@earnWithdrawAvailable": {
+    "placeholders": {
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "earnWithdrawMinimum": "Minimum payout: {minimum}",
+  "@earnWithdrawMinimum": {
+    "placeholders": {
+      "minimum": {
+        "type": "String"
+      }
+    }
+  },
+  "earnAmountBelowMinimum": "The minimum payout is {minimum}.",
+  "@earnAmountBelowMinimum": {
+    "placeholders": {
+      "minimum": {
+        "type": "String"
+      }
+    }
+  },
+  "earnAmountAboveAvailable": "You can withdraw up to {available}.",
+  "@earnAmountAboveAvailable": {
+    "placeholders": {
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "earnRequestedOn": "Requested {date}",
+  "@earnRequestedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "earnPaidOn": "Paid {date}",
+  "@earnPaidOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "earnRejectionReason": "Reason: {reason}",
+  "@earnRejectionReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "earnLoadMoreFailed": "Couldn't load more. Tap to try again.",
+  "ledgerTitle": "Transactions",
+  "ledgerSubtitle": "Every earning, reversal and payout",
+  "ledgerEmptyTitle": "No transactions yet",
+  "ledgerEmptyBody": "Earnings from delivered orders will appear here.",
+  "ledgerLoadFailed": "Couldn't load your transactions",
+  "ledgerTypeSale": "Order earning",
+  "ledgerTypeSaleReversal": "Order reversed",
+  "ledgerTypeAdjustment": "Adjustment",
+  "ledgerTypePayout": "Payout",
+  "ledgerTypePayoutReversal": "Payout returned",
+  "ledgerOrderRef": "Order #{number}",
+  "@ledgerOrderRef": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "ledgerBalanceAfter": "Balance {amount}",
+  "@ledgerBalanceAfter": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "revLoadFailedTitle": "Couldn't load reviews",
+  "revSending": "Sending…",
+  "revNoRatingYet": "No rating yet",
+  "revAgoMinutesV2": "{count, plural, =1{1m ago} other{{count}m ago}}",
+  "@revAgoMinutesV2": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "revAgoHoursV2": "{count, plural, =1{1h ago} other{{count}h ago}}",
+  "@revAgoHoursV2": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "revAgoDaysV2": "{count, plural, =1{1d ago} other{{count}d ago}}",
+  "@revAgoDaysV2": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "revAgoWeeksV2": "{count, plural, =1{1w ago} other{{count}w ago}}",
+  "@revAgoWeeksV2": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "prodFilterDrafts": "Drafts",
+  "prodEmptyDraftsTitle": "No drafts",
+  "prodEmptyDraftsBody": "Products you save as drafts will appear here.",
+  "prodDeleteTitle": "Delete this product?",
+  "prodDeleteBody": "“{title}” will be removed from your store. This can't be undone.",
+  "@prodDeleteBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "prodDeleted": "Product deleted",
+  "prodDeleteFailed": "Couldn't delete the product. Try again.",
+  "prodDeleteProduct": "Delete product",
+  "prodMoreActions": "More actions",
+  "prodRemovePhoto": "Remove",
+  "prodUploadingPhoto": "Uploading photo…",
+  "prodPhotoPickFailed": "Couldn't open your photos. Check photo access in Settings and try again.",
+  "prodPhotoUploadFailed": "Photo upload failed. Try again.",
+  "prodWaitForUpload": "Wait for the photo to finish uploading.",
+  "prodErrorTitleRequired": "Enter a title.",
+  "prodErrorPriceInvalid": "Enter a valid price.",
+  "prodErrorStockInvalid": "Enter a whole number, 0 or more.",
+  "prodErrorAmountInvalid": "Enter a valid amount.",
+  "prodErrorFixFields": "Check the highlighted fields.",
+  "prodOptionAvailable": "Available",
+  "prodOptionUnavailable": "Unavailable",
+  "prodLoadMoreFailed": "Couldn't load more products.",
+  "snapPickFailed": "Couldn't open the camera or your photos. Check permissions in Settings.",
+  "snapPublishing": "Publishing…",
+  "snapAnalyzeFailed": "Couldn't analyze the photo. Try again or choose another one.",
+  "ordStatusCancelled": "Cancelled",
+  "ordStatusRejected": "Rejected",
+  "ordStatusAccepted": "Accepted",
+  "ordStatusPickedUp": "Picked up",
+  "ordStatusOnTheWay": "On the way",
+  "ordStatusDelivered": "Delivered",
+  "ordMarkPreparing": "Start preparing",
+  "ordMarkReadyShort": "Ready",
+  "ordRejectTitle": "Reject this order?",
+  "ordRejectBody": "The customer will be notified. Pick a reason so they know what happened.",
+  "ordRejectReasonOutOfStock": "Items out of stock",
+  "ordRejectReasonTooBusy": "Store is too busy right now",
+  "ordRejectReasonClosing": "Store is closing soon",
+  "ordRejectReasonItemIssue": "Problem with an item or price",
+  "ordRejectReasonOther": "Other reason",
+  "ordRejectNoteHint": "Add a note for the customer (optional)",
+  "ordRejectConfirm": "Reject order",
+  "ordAcceptTitle": "How long to prepare?",
+  "ordAcceptBody": "The customer sees this as the time until the order is ready.",
+  "ordPrepMinutes": "{count, plural, =1{1 min} other{{count} min}}",
+  "@ordPrepMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordPrepStoreDefault": "Your usual",
+  "ordAcceptWithTime": "Accept · {time}",
+  "@ordAcceptWithTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "ordCallCustomer": "Call customer",
+  "ordCallRider": "Call rider",
+  "ordCallFailed": "Couldn't start the call",
+  "ordItemNote": "Note: {note}",
+  "@ordItemNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "ordDeliveryNotes": "Delivery notes",
+  "ordYourEarning": "Your earning",
+  "ordCommission": "Platform commission",
+  "ordReasonLabel": "Reason: {reason}",
+  "@ordReasonLabel": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "ordNotFoundTitle": "Order not found",
+  "ordNotFoundBody": "This order may have been removed or belongs to another store.",
+  "ordLoadOneFailed": "Couldn't load this order",
+  "ordLoadMoreFailed": "Couldn't load more orders",
+  "ordBrandDelivery": "{brand} delivery",
+  "@ordBrandDelivery": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "ordRiderStatusAssigned": "Rider assigned",
+  "ordRiderStatusHeadingToPickup": "Heading to your store",
+  "ordRiderStatusAtPickup": "At your store",
+  "ordRiderStatusHeadingToDropoff": "Heading to the customer",
+  "ordEmptyNew": "No new orders right now",
+  "ordEmptyCancelled": "No cancelled or rejected orders",
+  "dashEarningsToday": "Earnings today",
+  "dashVerifiedStore": "Verified store",
+  "notifNewOrderBodyNumber": "Order #{number}",
+  "@notifNewOrderBodyNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notifUpdatesChannelName": "Store updates",
+  "notifUpdatesChannelDescription": "Order changes, payouts, reviews and other store updates",
+  "notifOrderUpdateTitle": "Order update",
+  "notifOrderCancelledTitle": "Order cancelled",
+  "notifPayoutTitle": "Payout update",
+  "notifReviewTitle": "New review",
+  "common2ServerError": "Our server is having trouble. Please try again in a moment.",
+  "common2Offline": "Couldn't reach the server. Check your connection and try again.",
+  "common2CannotOpen": "Couldn't open {url}",
+  "@common2CannotOpen": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "common2Change": "Change",
+  "common2Remove": "Remove",
+  "authSessionExpired": "Your session has ended. Please sign in again.",
+  "authAccountBanned": "This account has been suspended. Contact support for help.",
+  "uiAppTitle": "{app} Seller",
+  "@uiAppTitle": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "uiLanguageAppliedBody": "The app is now in {language}.",
+  "@uiLanguageAppliedBody": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "uiOfflineTitle": "Can't connect right now",
+  "onbPhoneHeroTitleBrand": "Start selling on {app}",
+  "@onbPhoneHeroTitleBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbLegalContinuePrefixBrand": "By continuing you agree to {app}'s ",
+  "@onbLegalContinuePrefixBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbAgreePrefixBrand": "I agree to {app}'s ",
+  "@onbAgreePrefixBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbLegalSuffixBrand": ".",
+  "@onbLegalSuffixBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbCreateKickerBrand": "Welcome to {app}",
+  "@onbCreateKickerBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbDocsSubtitleBrand": "We verify every seller to keep {app} safe. Usually reviewed within 1–2 business days.",
+  "@onbDocsSubtitleBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbDocGovIdHintFull": "National ID, passport or driver's license",
+  "onbOtpResend": "Resend code",
+  "onbOtpResendIn": "Resend code in {seconds}s",
+  "@onbOtpResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "onbOtpResent": "We sent you a new code.",
+  "onbRejectedTitle": "Your application needs changes",
+  "onbRejectedReason": "Reason: {reason}",
+  "@onbRejectedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "onbRejectedBody": "Fix the items marked below, then submit again.",
+  "onbDocRejected": "Rejected",
+  "onbDocRejectedReason": "Rejected: {reason}. Upload a new one.",
+  "@onbDocRejectedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "onbDocRejectedNoReason": "Rejected. Upload a new one.",
+  "onbReupload": "Re-upload",
+  "onbDocInReview": "In review",
+  "onbDocApproved": "Approved",
+  "onbUploading": "Uploading…",
+  "onbDocsViewTitle": "Your documents",
+  "onbDocsViewSubtitle": "What you submitted for verification and where each item stands.",
+  "onbDocsLockedNote": "Documents can't be changed after approval. Contact support if something needs updating.",
+  "onbDocsPendingNote": "Your documents are being reviewed. If our team needs changes, you'll be able to update them here.",
+  "onbEditBusinessDetails": "Edit business details",
+  "onbReviewAutoRefresh": "This page updates by itself, and we'll notify you as soon as you're approved.",
+  "onbViewDocuments": "View submitted documents",
+  "onbSuspendedTitle": "Your store is suspended",
+  "onbSuspendedBody": "While it's suspended you can't receive orders or manage your store. Contact support to find out why and how to reactivate it.",
+  "onbEmailSupport": "Email support",
+  "onbCallSupport": "Call support",
+  "onbNoSupportContact": "Support contact details aren't available right now. Please try again later.",
+  "profBankCode": "Bank code (SWIFT / routing)",
+  "profAccountNumberIban": "Account number or IBAN",
+  "profAppearance": "Appearance",
+  "profAppearanceSubtitle": "Choose how the app looks. System default follows your device setting.",
+  "profAppearanceSystem": "System default",
+  "profAppearanceLight": "Light",
+  "profAppearanceDark": "Dark",
+  "profLogo": "Logo & cover photo",
+  "profUploadLogo": "Upload logo",
+  "profAddCover": "Add cover photo (optional)",
+  "profAcceptingOrders": "Accepting orders",
+  "profAcceptingOrdersOn": "Shoppers can order from your store.",
+  "profAcceptingOrdersOff": "Paused — shoppers can't place new orders.",
+  "profPrepTime": "Preparation time",
+  "profPrepTimeHint": "How long you usually need before an order is ready for pickup.",
+  "profMinutes": "{minutes} min",
+  "@profMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "prodOptStock": "Stock",
+  "prodOptStockHint": "Leave empty to not track",
+  "prodOptStockInvalid": "Enter a whole number from 0 to 100000, or leave empty",
+  "prodOptOutOfStock": "Out of stock",
+  "prodOptStockLeft": "{count} left",
+  "@prodOptStockLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursTitle": "Opening hours",
+  "hoursSetSwitch": "Set opening hours",
+  "hoursSetSwitchOn": "Shoppers can order only while you're open.",
+  "hoursSetSwitchOff": "Not set — your store counts as always open.",
+  "hoursOpen": "Open",
+  "hoursClosed": "Closed",
+  "hoursClosedAllDay": "Closed all day",
+  "hoursOpen24": "Open 24 hours",
+  "hoursAddRange": "Add hours",
+  "hoursRemoveRange": "Remove these hours",
+  "hoursCopyToAll": "Copy to all days",
+  "hoursCopiedToAll": "{day}'s hours now apply to every day.",
+  "@hoursCopiedToAll": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursOpens": "Opens",
+  "hoursCloses": "Closes",
+  "hoursRangeNextDay": "{range} (next day)",
+  "@hoursRangeNextDay": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursNextDayShort": "Next day",
+  "hoursMaxRanges": "Up to {count} time ranges a day.",
+  "@hoursMaxRanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursErrOverlap": "These hours overlap another range on this day.",
+  "hoursErrTooMany": "A day can have at most {count} time ranges.",
+  "@hoursErrTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursFixErrors": "Fix the highlighted hours before saving.",
+  "hoursSaved": "Opening hours updated.",
+  "hoursDiscardTitle": "Discard changes?",
+  "hoursDiscardBody": "Your changes to opening hours haven't been saved.",
+  "hoursDiscard": "Discard",
+  "hoursKeepEditing": "Keep editing",
+  "hoursTimezone": "Times are in {zone} time.",
+  "@hoursTimezone": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursPauseHint": "Pause stops new orders even during opening hours.",
+  "hoursSummaryNotSet": "Not set · always open",
+  "hoursSummaryToday": "Today {hours}",
+  "@hoursSummaryToday": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursSummaryClosedToday": "Closed today",
+  "hoursSummaryClosedDays": "Closed {days}",
+  "@hoursSummaryClosedDays": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursSummaryAlwaysOpen": "Open 24 hours, every day",
+  "hoursStatusPaused": "Paused",
+  "hoursStatusPausedBody": "not taking new orders",
+  "hoursUntil": "until {time}",
+  "@hoursUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursOpensAt": "opens {time}",
+  "@hoursOpensAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursNoSetHours": "no set hours",
+  "hoursManage": "Manage",
+  "ledgerTypeRefundClawback": "Refund to customer",
+  "ledgerRefundOf": "Your share of a {amount} refund",
+  "@ledgerRefundOf": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "ledgerSubtitleWithRefunds": "Every earning, refund, reversal and payout",
+  "ordMoneyCustomerPaid": "Customer paid",
+  "ordMoneyYourPayout": "Your payout",
+  "ordMoneyPayment": "Payment",
+  "ordMoneyRefundedFull": "Refunded to customer",
+  "ordMoneyRefundedPartly": "Partly refunded to customer",
+  "ordMoneyStatusPaid": "Paid",
+  "ordMoneyStatusRefunded": "Refunded",
+  "ordMoneyStatusFailed": "Payment failed",
+  "ordMoneyStatusCollect": "Collect on delivery",
+  "ordMoneyStatusPending": "Awaiting payment",
+  "ordMoneyFundedByYou": "Funded by you",
+  "ordMoneyFundedByPlatform": "Funded by the platform",
+  "ordMoneyCofunded": "Co-funded",
+  "ordMoneyNotEarned": "Not earned",
+  "ordMoneyNotEarnedRejected": "You rejected this order, so nothing is credited to you.",
+  "ordMoneyNotEarnedCancelled": "This order was cancelled, so nothing is credited to you.",
+  "ordMoneyItems": "Items",
+  "ordMoneyShopDiscount": "Discount funded by you",
+  "ordMoneyCommissionRate": "Commission ({rate}%)",
+  "@ordMoneyCommissionRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "ordMoneyRefundShare": "Refund taken from your earnings",
+  "ordMoneyAfterRefunds": "Payout after refunds",
+  "ordMoneyPlatformNote": "The platform paid {amount} of the discount, and the delivery fee goes to delivery — neither comes out of your payout.",
+  "@ordMoneyPlatformNote": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "ordMoneyDeliveryNote": "The delivery fee goes to delivery and is not part of your payout.",
+  "ordTlTitle": "Timeline",
+  "ordTlPlaced": "Order placed",
+  "ordTlAccepted": "Accepted",
+  "ordTlReady": "Ready for pickup",
+  "ordTlPickedUp": "Picked up by rider",
+  "ordTlDelivered": "Delivered",
+  "ordTlCancelled": "Cancelled",
+  "ordTlRejected": "Rejected",
+  "ordTlPrepTook": "Prepared in {minutes} min",
+  "@ordTlPrepTook": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "ordPrepCustom": "Other",
+  "ordPrepCustomHint": "Minutes",
+  "ordPrepCustomSuffix": "min",
+  "ordPrepCustomInvalid": "Enter 1 to {max} minutes",
+  "@ordPrepCustomInvalid": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "alarmChannelName": "New order alarm",
+  "alarmChannelDescription": "Loud, repeating alert for new orders",
+  "alarmNewOrderTitle": "New order!",
+  "alarmNewOrdersTitle": "{count} new orders!",
+  "@alarmNewOrdersTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "alarmBody": "A customer is waiting. Accept or reject it to stop the alarm.",
+  "alarmOpenOrder": "Open order",
+  "alarmSilence": "Silence",
+  "alarmSettingsTitle": "Order alarm",
+  "alarmSettingsIntro": "How the app alerts you to new orders while it is open.",
+  "alarmSettingsEnabled": "Ring for new orders",
+  "alarmSettingsEnabledBody": "Plays a loud, repeating sound with a full-screen alert until you accept, reject or open the order.",
+  "alarmSettingsSound": "Sound",
+  "alarmSoundBell": "Loud bell",
+  "alarmSoundChime": "Chime",
+  "alarmSettingsVolume": "Volume",
+  "alarmSettingsTest": "Test",
+  "alarmSettingsVibrate": "Vibrate",
+  "alarmSettingsKeepAwake": "Keep screen on while open",
+  "alarmSettingsKeepAwakeBody": "The screen stays on while your store is taking orders and the app is open.",
+  "alarmSettingsBackgroundNote": "When the app is closed, new orders arrive as notifications. Keep notifications allowed for this app so you never miss one.",
+  "busyButton": "Busy?",
+  "busyBadge": "+{minutes} min",
+  "@busyBadge": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "busyTitle": "Too busy right now?",
+  "busyBody": "Take a short break from new orders or give yourself more prep time. Both end by themselves.",
+  "busySwitchOff": "Your store is paused in store settings. Turn orders back on there.",
+  "busyPausedUntil": "Paused · back at {time}",
+  "@busyPausedUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "busyResumeNow": "Resume now",
+  "busyPauseHeader": "Pause new orders for",
+  "busyPauseMinutes": "{minutes} min",
+  "@busyPauseMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "busyPauseTomorrow": "Until tomorrow's opening",
+  "busyPrepTitle": "Busy mode",
+  "busyPrepBody": "Add 15 minutes to your prep time for the next hour.",
+  "busyPrepActive": "+{minutes} min prep time until {time}",
+  "@busyPrepActive": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "busyPrepStart": "+15 min",
+  "busyPrepEnd": "End",
+  "insTitle": "Insights",
+  "insEntryBody": "Sales, best sellers and busy times",
+  "insRangeToday": "Today",
+  "insRange7d": "7 days",
+  "insRange30d": "30 days",
+  "insRangeCustom": "Custom",
+  "insRangeTooLong": "Choose a range of at most 92 days",
+  "insSales": "Sales",
+  "insOrders": "Orders",
+  "insAvgOrder": "Average order",
+  "insEarnings": "Your earnings",
+  "insSalesByDay": "Sales by day",
+  "insOrdersByHour": "Orders by hour",
+  "insBestDay": "Best day: {day} · {amount}",
+  "@insBestDay": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "insOrdersCount": "{count, plural, =1{1 order} other{{count} orders}}",
+  "@insOrdersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "insOperations": "Operations",
+  "insAcceptance": "Acceptance rate",
+  "insPrepTime": "Average prep time",
+  "insMinutes": "{minutes} min",
+  "@insMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "insCancellation": "Cancelled or rejected",
+  "insOrdersPlaced": "Orders received",
+  "insBusyTimes": "Busy times",
+  "insTopItems": "Best sellers",
+  "insSoldQty": "{qty} sold",
+  "@insSoldQty": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  },
+  "insRatings": "Ratings",
+  "insReviewCount": "{count, plural, =1{1 review} other{{count} reviews}}",
+  "@insReviewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "insNoSales": "No sales in this period.",
+  "insNoReviews": "No reviews in this period.",
+  "insEmptyTitle": "Nothing to show yet",
+  "insEmptyBody": "Figures appear here once orders come in for this period.",
+  "insLoadFailed": "Couldn't load insights",
+  "accountDeleteTitle": "Delete account",
+  "accountDeleteIntro": "Your account is deleted {days} days after you confirm. Until then you can sign in and cancel.",
+  "@accountDeleteIntro": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "accountDeleteIntroNow": "Your account is deleted shortly after you confirm.",
+  "accountDeleteWhatGoes": "What we delete",
+  "accountDeleteWhatStays": "What we keep",
+  "accountDeleteBlockedTitle": "Finish these first",
+  "accountDeleteWalletWarning": "Your wallet still has {amount}. Deleting your account gives it up, and it can't be refunded afterwards.",
+  "@accountDeleteWalletWarning": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteWalletConsent": "I understand I lose my wallet balance",
+  "accountDeleteReasonLabel": "Why are you leaving? (optional)",
+  "accountDeleteTypeToConfirm": "Type {word} to confirm",
+  "@accountDeleteTypeToConfirm": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteConfirmWord": "DELETE",
+  "accountDeleteButton": "Delete my account",
+  "accountDeleteCodeTitle": "Confirm it's you",
+  "accountDeleteCodeBody": "Enter the 6-digit code we sent to {phone}.",
+  "@accountDeleteCodeBody": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteCodeButton": "Confirm and delete",
+  "accountDeletePendingTitle": "Deletion scheduled",
+  "accountDeletePendingBody": "Your account will be deleted on {date}. You can still change your mind until then.",
+  "@accountDeletePendingBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteCancelButton": "Cancel deletion",
+  "accountDeleteCancelled": "Deletion cancelled. Your account stays active.",
+  "accountDeleteScheduledToast": "Your account will be deleted on {date}. Sign in before then to cancel.",
+  "@accountDeleteScheduledToast": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteReauthNeeded": "Confirm it's you by signing in again.",
+  "accountDeletePromptTitle": "Your account is scheduled for deletion",
+  "accountDeletePromptBody": "It will be deleted on {date}. Do you want to keep it?",
+  "@accountDeletePromptBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteKeepButton": "Keep my account",
+  "accountDeleteContinueButton": "Continue with deletion",
+  "accountDeleteLoadFailed": "Couldn't load your account details. Check your connection and try again.",
+  "accountDeleteWalletTitle": "Wallet",
+  "profDeleteAccount": "Delete account",
+  "authPhoneInUseOtherAccount": "This phone number belongs to another account that signs in a different way. Sign in that way, or use another number.",
+  "authEmailInUseOtherAccount": "This email belongs to another account that signs in a different way. Sign in with that method (for example your phone number) instead.",
+  "pushPrimerTitle": "Don't miss new orders",
+  "pushPrimerBody": "Turn on notifications so new orders reach you even when the app is closed. Customers are waiting on you to accept them.",
+  "pushPrimerAllow": "Turn on notifications",
+  "pushPrimerLater": "Not now",
+  "bankStatusVerified": "Verified",
+  "bankStatusPending": "Pending review",
+  "bankStatusRejected": "Rejected",
+  "bankFirstNotice": "Add the account your payouts should go to. We verify it before the first payout.",
+  "bankPendingNotice": "We're verifying this account. You can request payouts once it's verified.",
+  "bankRejectedNotice": "This account couldn't be verified. Check the details and save them again.",
+  "bankReverifyNotice": "Changing these details sends the account back for verification. Payouts pause until it's verified again.",
+  "bankSavedReverify": "Saved. Your new account will be verified before the next payout.",
+  "earnNoBankNotice": "Add a bank account to withdraw",
+  "earnBankPendingNotice": "Your bank account is being verified — withdrawals open once it's verified",
+  "earnBankRejectedNotice": "Your bank account couldn't be verified — update it to withdraw",
+  "earnRefunds30Days": "Refunds taken back · last 30 days",
+  "helpSection": "Help",
+  "helpSupport": "Help & support",
+  "helpBody": "Questions about orders, payouts or your store? Get in touch.",
+  "helpTerms": "Terms of service",
+  "helpPrivacy": "Privacy policy",
+  "quickAvailableLabel": "Available to order",
+  "quickBackAt": "Sold out · back {time}",
+  "@quickBackAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "quickSoldOutBadge": "Sold out",
+  "quickLockedBadge": "Taken off sale",
+  "quickLockedTitle": "Taken off sale by the platform",
+  "quickLockedBody": "The platform took this product off sale. You can still edit it, but only support can put it back on sale.",
+  "quickLockedReason": "Reason: {reason}. Contact support to put it back on sale.",
+  "@quickLockedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "quickMarkSoldOut": "Mark sold out",
+  "quickMarkSoldOutBody": "Until you switch it back on",
+  "quickSoldOutToday": "Sold out until tomorrow",
+  "quickSoldOutTodayBody": "Comes back by itself when you open tomorrow",
+  "quickMarkAvailable": "Mark available",
+  "quickOptionOn": "Option available",
+  "quickOptionOff": "Option sold out",
+  "quickRestockTitle": "Put it back on sale?",
+  "quickRestockBody": "You added stock to a product that's marked out of stock. Set it to Active so customers can order it again.",
+  "quickRestockKeep": "Keep out of stock",
+  "quickRestockActivate": "Set active",
+  "quickSearchHint": "Search products or SKU",
+  "quickSearchEmptyTitle": "No matching products",
+  "quickSearchEmptyBody": "Try another name or SKU.",
+  "quickStockUntracked": "Stock not tracked",
+  "quickTrackStock": "Track stock",
+  "quickTrackStockOn": "Sells out automatically when the count reaches zero.",
+  "quickTrackStockOff": "No count kept — it stays available until you mark it sold out.",
+  "zoneInside": "Delivery zone: {zone}",
+  "@zoneInside": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "zoneOutside": "This address is outside our delivery zones, so customers may not see your store yet.",
+  "engRevMore": "More",
+  "engRevReport": "Report review",
+  "engRevReported": "Reported",
+  "engRevHiddenByTeam": "Hidden by our team — customers don't see it and it doesn't count towards your rating.",
+  "engRevReportTitle": "Report this review",
+  "engRevReportBody": "Our team checks every report. Reviews that break the rules are hidden.",
+  "engRevReportNoteHint": "Add details for our team (optional)",
+  "engRevReportSend": "Send report",
+  "engRevReportedTitle": "Report sent",
+  "engRevReportedBody": "Thanks — our team will review it.",
+  "engRevReasonSpam": "Spam or advertising",
+  "engRevReasonOffensive": "Offensive or abusive",
+  "engRevReasonFake": "Fake or misleading",
+  "engRevReasonIrrelevant": "Not about my store or products",
+  "engRevReasonPersonalInfo": "Shares personal information",
+  "engRevReasonOther": "Something else",
+  "rxAdd": "Add",
+  "rxAddUnavailable": "Add a medicine you can't supply",
+  "rxAlreadyVerified": "This prescription is already verified. Accept the order from Orders.",
+  "rxApprove": "Prescription OK",
+  "rxApprovedBefore": "Approved before",
+  "rxBuildQuote": "Build a quote",
+  "rxCurrentQuote": "Current quote",
+  "rxDeskTitle": "Prescriptions",
+  "rxEmptyQuoted": "Quotes you send appear here.",
+  "rxEmptyRequests": "No quote requests right now.",
+  "rxEmptyVerify": "No orders waiting for a prescription check.",
+  "rxInsteadOf": "Instead of {name}",
+  "@rxInsteadOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rxLess": "One less",
+  "rxLineUnavailable": "Not available",
+  "rxMarkSubstitute": "Substitute for…",
+  "rxMore": "One more",
+  "rxNearbyBadge": "Nearby",
+  "rxNewBadge": "New",
+  "rxNewQuote": "Send a new quote",
+  "rxNoFiles": "No pages uploaded.",
+  "rxNoLongerPending": "This prescription no longer needs action.",
+  "rxNotSubstitute": "Not a substitute",
+  "rxOpenPage": "Open page {number}",
+  "@rxOpenPage": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "rxOrderItems": "Items in the order",
+  "rxOrderPrescriptions": "Prescription",
+  "rxOrderRejected": "Order rejected. The customer is refunded.",
+  "rxPatientAge": "{years} yrs",
+  "@rxPatientAge": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "rxPatientCustomer": "Customer",
+  "rxProductRequires": "Prescription required",
+  "rxProductRequiresHelp": "Customers must attach a prescription, and you check it before accepting the order.",
+  "rxQuoteAcceptedBadge": "Ordered",
+  "rxQuoteDeclinedBadge": "Declined",
+  "rxQuoteExpiredBadge": "Expired",
+  "rxQuoteNotesHint": "Note for the customer (optional)",
+  "rxQuoteSent": "Quote sent to the customer.",
+  "rxQuoteSentBadge": "Quote sent",
+  "rxReject": "Reject",
+  "rxRejectAlsoPrescription": "The prescription is rejected too and the customer is asked to upload it again.",
+  "rxRejectConfirm": "Reject",
+  "rxRejectNote": "Note for the customer (optional)",
+  "rxRejectNoteRequired": "Say why (required)",
+  "rxRejectTitle": "Why are you rejecting it?",
+  "rxRejectedBadge": "Rejected",
+  "rxRemoveLine": "Remove",
+  "rxRequestRejected": "Prescription rejected. The customer is asked to upload it again.",
+  "rxRequestTitle": "Prescription #{id}",
+  "@rxRequestTitle": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "rxSearchProducts": "Search your products",
+  "rxSendQuote": "Send quote",
+  "rxSendQuoteTotal": "Send quote · {total}",
+  "@rxSendQuoteTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "rxSubstituteFor": "Replaces which prescribed medicine?",
+  "rxSubstituteHint": "e.g. Augmentin 625",
+  "rxTabQuoted": "Quoted",
+  "rxTabRequests": "Quote requests",
+  "rxTabVerify": "To verify",
+  "rxUnavailableHint": "Medicine name",
+  "rxVerified": "Prescription verified. You can accept the order now.",
+  "rxVerifiedBadge": "Verified",
+  "rxVerifyBadge": "Check prescription",
+  "rxVerifyCta": "Check prescription",
+  "rxVerifyTitle": "Check prescription",
+  "ordMoneyTaxYouRemit": "Tax collected (you pay it to the tax office)",
+  "ordMoneyTaxPlatformRemits": "Tax in the price (the platform pays it)",
+  "supportTicketsTitle": "My support requests",
+  "supportNewTicket": "New request",
+  "supportTicketsEmptyBody": "No support requests yet. Ask us about orders, payouts, your products or your account — we reply here.",
+  "supportLoadFailed": "We couldn't load this. Check your connection and try again.",
+  "supportRetry": "Try again",
+  "supportShowMore": "Show more",
+  "supportNewTitle": "Contact support",
+  "supportWhatAbout": "What is it about?",
+  "supportAboutOrder": "About order {number}",
+  "@supportAboutOrder": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "supportMessageLabel": "Describe the problem",
+  "supportMessageHint": "Tell us what happened. Photos help.",
+  "supportAddPhoto": "Add photo",
+  "supportRemovePhoto": "Remove photo",
+  "supportSend": "Send",
+  "supportSendRequest": "Send request",
+  "supportMessageTooShort": "Please write a little more so we can help.",
+  "supportChooseCategory": "Choose what your request is about.",
+  "supportSendFailed": "We couldn't send that. Try again.",
+  "supportReplyHint": "Write a reply…",
+  "supportClose": "Close",
+  "supportReopen": "Reopen",
+  "supportClosedNote": "This request is closed. Reopen it if you still need help.",
+  "supportYou": "You",
+  "supportAgent": "Support",
+  "supportStatusOpen": "Waiting for support",
+  "supportStatusPending": "Support replied",
+  "supportStatusResolved": "Resolved",
+  "supportStatusClosed": "Closed",
+  "alarmBackgroundNoteAndroid": "With the app in the background, a new order rings as an alarm notification for up to 3 minutes, even on the lock screen (without the order's details). Keep notifications allowed and battery optimisation off for this app.",
+  "alarmBackgroundNoteIos": "With the app in the background or the phone locked, iPhone plays the new-order sound once as a time-sensitive notification; it can't keep ringing. Keep notifications and Time Sensitive alerts allowed, and keep the app open on the counter while the store is open.",
+  "alarmBatteryPromptTitle": "Don't miss new orders",
+  "alarmBatteryPromptBody": "Android may delay order alerts to save battery while the phone sits idle. Allow the app to run without battery restrictions so new orders ring right away.",
+  "alarmBatteryPromptAllow": "Allow",
+  "alarmBatteryPromptLater": "Not now",
+  "alarmBgTitle": "New order",
+  "alarmBgBody": "A customer is waiting. Open the app to accept or reject it.",
+  "alarmOpen": "Open",
+  "alarmReadyTitle": "The alarm may not be heard",
+  "alarmReadyNotifications": "Notifications are off for this app, so new orders arrive silently.",
+  "alarmReadyChannel": "The \"New order alarm\" notifications are muted or turned off.",
+  "alarmReadyBattery": "Battery optimisation can delay new-order alerts while the phone is idle.",
+  "alarmReadyFullScreen": "Full-screen alerts are off, so the alarm can't light up a locked phone.",
+  "alarmReadyFix": "Fix",
+  "alarmShow": "Show",
+  "alarmMoreWaiting": "{count, plural, =1{1 more new order is waiting} other{{count} more new orders are waiting}}",
+  "@alarmMoreWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbAccountMenu": "Account",
+  "ordCancelOrder": "Cancel order",
+  "ordCancelTitle": "Cancel this order?",
+  "ordCancelBody": "You accepted it already. The customer is refunded and told why. Frequent cancellations can affect your store.",
+  "ordCancelKeep": "Keep order",
+  "ordCancelConfirm": "Cancel order",
+  "ordCancelReasonItemUnavailable": "An item is unavailable",
+  "ordCancelReasonClosing": "The store has to close",
+  "ordGetHelp": "Get help with this order",
+  "ordRiderStatusAtDropoff": "At the customer's door",
+  "ordRiderStatusReturning": "Delivery failed · bringing the items back",
+  "ordRiderStatusReturned": "Items returned to the store",
+  "profZoneReviewTitle": "Zone change submitted for review",
+  "profZoneReviewBody": "Your store stays in its current zone until our team approves the move.",
+  "profZoneReviewBodyZone": "Requested: {zone}. Your store stays in its current zone until our team approves the move.",
+  "@profZoneReviewBodyZone": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "profZoneReviewWithdraw": "Withdraw request",
+  "rxClaimTitle": "Take this request",
+  "rxClaimBody": "Nearby pharmacies can see this request. Take it to quote it yourself and see the patient's full details.",
+  "rxClaimAction": "Take request",
+  "rxPrivacyNote": "Only initials and an age range are shown until your pharmacy takes the request.",
+  "rxPatientAgeBand": "Age {band}",
+  "@rxPatientAgeBand": {
+    "placeholders": {
+      "band": {
+        "type": "String"
+      }
+    }
+  },
+  "rxHiddenFiles": "{count, plural, =1{1 file is waiting.} other{{count} files are waiting.}}",
+  "@rxHiddenFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rxClaimedNote": "Your pharmacy has this request. Send a quote within 30 minutes or it goes back to nearby pharmacies.",
+  "rxReleaseAction": "Hand back",
+  "prodSectionSpecs": "Specifications",
+  "@prodSectionSpecs": {
+    "description": "Product form section title"
+  },
+  "prodSpecsHelp": "Shown on the product page. Leave any you don't know empty.",
+  "@prodSpecsHelp": {
+    "description": "Help under the specifications section title"
+  },
+  "prodSpecNotSet": "Not set",
+  "@prodSpecNotSet": {
+    "description": "Specification field placeholder"
+  },
+  "commonYes": "Yes",
+  "@commonYes": {
+    "description": "Yes"
+  },
+  "commonNo": "No",
+  "@commonNo": {
+    "description": "No"
+  },
+  "ordScheduledFor": "Scheduled · {slot}",
+  "@ordScheduledFor": {
+    "description": "Order card strip: the customer booked a delivery slot",
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "posTitle": "Point of sale",
+  "posEntryBody": "Sell at the counter: scan, take cash or card, print receipts",
+  "posLock": "Lock",
+  "posSetupTitle": "Set up your till",
+  "posSetupBody": "You'll be the till's manager. Add cashiers later, each with their own PIN.",
+  "posSetupNameHint": "Your name",
+  "posSetupPinHint": "PIN (4 to 6 digits)",
+  "posSetupPinAgainHint": "PIN again",
+  "posSetupPinRule": "Enter your name and a 4 to 6 digit PIN.",
+  "posSetupPinMismatch": "The two PINs don't match.",
+  "posSetupStart": "Start selling",
+  "posDefaultTillName": "Front counter",
+  "posTillNameHint": "Till name",
+  "posPickTillTitle": "Which till is this?",
+  "posPickTillBody": "Pick the till this device is, or add a new one.",
+  "posAddTill": "Add a till",
+  "posAdd": "Add",
+  "posShiftOpen": "Shift open",
+  "posWhoIsSelling": "Who's at the till?",
+  "posManager": "Manager",
+  "posCashier": "Cashier",
+  "posHelloName": "Hi {name}",
+  "@posHelloName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "posEnterPin": "Enter your PIN",
+  "posNotYou": "Not you?",
+  "posPinDelete": "Delete",
+  "posPinEnter": "Enter",
+  "posOpenShiftTitle": "Open a shift",
+  "posOpenShiftBody": "{name} on {till}. Count the cash in the drawer to start.",
+  "@posOpenShiftBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "till": {
+        "type": "String"
+      }
+    }
+  },
+  "posOpenShift": "Open shift",
+  "posSales": "Sales",
+  "posShift": "Shift",
+  "posSettings": "Till settings",
+  "posSearchHint": "Search or scan a product",
+  "posAll": "All",
+  "posNoProducts": "No products to sell yet. Add products first.",
+  "posNoMatch": "Nothing matches",
+  "posOutOfStock": "Sold out",
+  "posCodeNotFound": "Nothing in your store has the code {code}",
+  "@posCodeNotFound": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "posScanTitle": "Scan a barcode",
+  "posScanBody": "Hold the code inside the frame",
+  "posRequired": "required",
+  "posAddForPrice": "Add · {price}",
+  "@posAddForPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "posCart": "Cart",
+  "posViewCart": "{count, plural, =1{1 item} other{{count} items}} · {total}",
+  "@posViewCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "posCartEmpty": "Scan or tap products to start a sale",
+  "posWalkIn": "Walk-in customer",
+  "posAddCustomer": "Add customer",
+  "posAddCustomerBody": "Their sale shows in their RapidMart orders",
+  "posPhoneHint": "Phone number",
+  "posFindCustomer": "Find customer",
+  "posCustomerNotFound": "No customer has this number",
+  "posCustomer": "Customer",
+  "posMore": "More",
+  "posParkedSales": "Parked sales",
+  "posParkSale": "Park this sale",
+  "posPark": "Park",
+  "posParkLabelHint": "Name it (optional), e.g. blue jacket",
+  "posParked": "Sale parked",
+  "posNoParked": "No parked sales",
+  "posParkedItems": "{count, plural, =1{1 line} other{{count} lines}}",
+  "@posParkedItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "posResume": "Resume",
+  "posFinishCurrentFirst": "Finish or park the current sale first",
+  "posClearCart": "Clear cart",
+  "posPriceChanged": "Price {price}",
+  "@posPriceChanged": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "posPercentOffShort": "{percent}% off",
+  "@posPercentOffShort": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "posAmountOffShort": "{amount} off",
+  "@posAmountOffShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "posPriceNeedsManager": "A manager will be asked to approve the new price",
+  "posSubtotal": "Subtotal",
+  "posDiscount": "Discount",
+  "posDiscountApplied": "Discount on",
+  "posSaleDiscount": "Discount on the sale",
+  "posTax": "Tax",
+  "posTaxIncluded": "Tax included",
+  "posRounding": "Rounding",
+  "posTotal": "Total",
+  "posCharge": "Charge",
+  "posPercentOff": "% off",
+  "posAmountOff": "Amount off",
+  "posNewPrice": "New price",
+  "posReasonHint": "Reason (optional)",
+  "posRemove": "Remove",
+  "posApply": "Apply",
+  "posApprovalTitle": "Manager approval",
+  "posApprovalBody": "A manager enters their PIN to allow this",
+  "posTotalDue": "Total due",
+  "posRoundedBy": "Rounded by {amount} for cash",
+  "@posRoundedBy": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "posCash": "Cash",
+  "posCardMachine": "Card machine",
+  "posSplit": "Split",
+  "posOnCard": "On card",
+  "posSlipReference": "Slip number (optional)",
+  "posCashReceived": "Cash received",
+  "posCashPart": "Cash part: {amount}",
+  "@posCashPart": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "posExact": "Exact",
+  "posChangeDue": "Change",
+  "posStillDue": "Still due",
+  "posTakePayment": "Take payment",
+  "posSaleComplete": "Sale complete",
+  "posPrint": "Print",
+  "posSendReceipt": "Send receipt",
+  "posNewSale": "New sale",
+  "posReceiptShareText": "Your receipt from {store}: {url}",
+  "@posReceiptShareText": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "posLinkCopied": "Receipt link copied",
+  "posReceiptNumber": "Receipt",
+  "posReceiptTaxNo": "Tax no. {number}",
+  "@posReceiptTaxNo": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "posChange": "Change",
+  "posRefunded": "Refunded",
+  "posPartlyRefunded": "Part refunded",
+  "posSearchReceipt": "Receipt number",
+  "posThisShift": "This shift",
+  "posAllSales": "All sales",
+  "posNoSales": "No sales yet",
+  "posLoadMore": "Load more",
+  "posRefund": "Refund",
+  "posRefundDone": "Refund done",
+  "posReturnableOf": "{left} of {total} can be returned",
+  "@posReturnableOf": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "posCashFromDrawer": "Cash from drawer",
+  "posBackOnShelf": "Back on the shelf",
+  "posBackOnShelfBody": "Adds the items back to stock. Turn off for damaged goods.",
+  "posRefundAmount": "Refund {amount}",
+  "@posRefundAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "posPickItemsToReturn": "Pick the items being returned",
+  "posZReport": "Z report",
+  "posShiftSummary": "Shift",
+  "posOpenedAt": "Opened",
+  "posClosedAt": "Closed",
+  "posSalesCount": "Sales",
+  "posGrossSales": "Total sales",
+  "posDiscounts": "Discounts",
+  "posRefundsCount": "{count, plural, =1{1 refund} other{{count} refunds}}",
+  "@posRefundsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "posByPayment": "By payment",
+  "posByCashier": "By cashier",
+  "posDrawer": "Cash drawer",
+  "posOpeningFloat": "Opening float",
+  "posCashSales": "Cash sales",
+  "posPayIn": "Pay in",
+  "posPayOut": "Pay out",
+  "posCashDrop": "Cash drop",
+  "posCashRefunds": "Cash refunds",
+  "posExpectedCash": "Expected in drawer",
+  "posCountedCash": "Counted",
+  "posDifference": "Difference",
+  "posCloseShift": "Close shift",
+  "posCountDrawer": "Count the cash in the drawer",
+  "posCountMatches": "The count matches",
+  "posCountOffBy": "Off by {amount}",
+  "@posCountOffBy": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "posCloseNotesHint": "Notes (needed if the count is off)",
+  "posShiftClosed": "Shift closed",
+  "posDone": "Done",
+  "posSave": "Save",
+  "posPrinter": "Receipt printer",
+  "posNoPrinter": "No printer yet",
+  "posPrinterBluetooth": "Bluetooth",
+  "posPrinterLan": "Network",
+  "posChoosePrinter": "Choose printer",
+  "posTestPrint": "Test print",
+  "posTestPrintBody": "RapidMart POS\nPrinter connected",
+  "posPrinterHelp": "Pair the printer in your phone's Bluetooth settings first. Sunmi devices show their built-in printer as InnerPrinter.",
+  "posPrinterIpHint": "Printer address, e.g. 192.168.1.50",
+  "posNoPairedPrinters": "No paired printers. Pair one in Bluetooth settings, then come back.",
+  "posPrinterNotSet": "Set up a receipt printer in Till settings",
+  "posPrinterUnreachable": "Couldn't reach the printer. Check it's on and paired.",
+  "posStaff": "Cashiers",
+  "posCashierCap": "Cashier · discounts up to {percent}%",
+  "@posCashierCap": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "posResetPin": "Change PIN",
+  "posResetPinFor": "New PIN for {name}",
+  "@posResetPinFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "posAddCashier": "Add a cashier",
+  "posManagerBody": "Can approve discounts, refunds and cash, and manage staff",
+  "posDiscountCap": "Biggest discount they can give",
+  "posPermRefund": "Refunds",
+  "posPermPrice": "Change prices",
+  "posPermCash": "Pay in and pay out",
+  "posPermVariance": "Close a shift with a difference",
+  "posStaffAdded": "Cashier added",
+  "ordPickup": "Pickup",
+  "ordHandedOver": "Handed over",
+  "storePickupTitle": "Customers can collect",
+  "storePickupBody": "No delivery fee or rider. You hand the order over at the counter.",
+  "storePickupInstructionsHint": "Where to collect, e.g. counter 2",
+  "posScanPass": "Scan their RapidMart code",
+  "posPassExpired": "That code has expired. Ask the customer to show it again.",
+  "posCustomerAdded": "{name} added to the sale",
+  "posWalletAvailable": "Wallet: up to {amount}",
+  "posWallet": "Wallet",
+  "posFromWallet": "{amount} from their RapidMart wallet",
+  "posRefundToWallet": "To wallet",
+  "@posCustomerAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@posWalletAvailable": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@posFromWallet": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "insOnline": "Online sales",
+  "insInStore": "In-store sales",
+  "posOffline": "Offline",
+  "posOfflineBanner": "Offline. Cash and card machine sales are saved here and sync when the internet is back.",
+  "posOfflineWaiting": "{count, plural, =1{1 sale waiting to sync} other{{count} sales waiting to sync}}",
+  "@posOfflineWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "posOfflineSyncNow": "Sync now",
+  "posOfflinePinUnknown": "This cashier hasn't unlocked this till online in the last day. Connect to the internet to sign in.",
+  "posOfflineWrongPin": "Wrong PIN.",
+  "posOfflineTooManyTries": "Too many wrong PINs. Try again in a few minutes.",
+  "posOfflineNotInPriceList": "This item was added after the till was last online. Connect to the internet to sell it.",
+  "posOfflinePackExpired": "The till's prices are more than a day old. Connect to the internet to keep selling.",
+  "posOfflineNoWallet": "Wallet payments need the internet. Take cash or the card machine.",
+  "posOfflineNeedsManager": "A manager's approval needs the internet. Remove the discount or price change, or reconnect.",
+  "posOfflineNoShift": "Connect to the internet to open or close a shift.",
+  "posOfflineCloseBlocked": "{count, plural, =1{1 offline sale still has to sync before the shift can close.} other{{count} offline sales still have to sync before the shift can close.}}",
+  "@posOfflineCloseBlocked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "posOfflineReceipt": "Offline sale",
+  "posOfflineQueued": "Saved on this till. It syncs when the internet is back.",
+  "posOfflineNotSynced": "Couldn't sync",
+  "posOfflineCheck": "Check",
+  "posOfflineAfterSync": "Refunds and the receipt link are ready once this sale syncs.",
+  "posWeighTitle": "Weigh {name}",
+  "@posWeighTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "posWeightKg": "Weight (kg)",
+  "posPerKg": "{price}/kg",
+  "@posPerKg": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "posWeightLine": "{weight} kg × {price}/kg",
+  "@posWeightLine": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "posWeigh": "Weigh",
+  "posScaleLabels": "Scale labels",
+  "posScaleLabelsBody": "Barcodes your scale prints start with 2, then the item's 5-digit scale code, then 5 digits for the weight or the price.",
+  "posScaleOff": "No scale labels",
+  "posScaleWeight": "Label carries the weight (grams)",
+  "posScalePrice": "Label carries the price",
+  "posSoldByWeight": "Sold by weight",
+  "posSoldByWeightBody": "The price is per kilogram. It's weighed at your till; customers can't order it in the app.",
+  "posScaleCode": "Scale code",
+  "posScaleCodeHint": "5 digits, as on your scale's labels",
+  "prodBarcode": "Barcode",
+  "prodScaleCodeError": "Use 5 digits.",
+  "posTables": "Tables",
+  "posNewTable": "New table",
+  "posTableNumber": "Table",
+  "posTableHint": "Table number or name",
+  "posGuests": "Guests",
+  "posTableLabel": "Table {table}",
+  "@posTableLabel": {
+    "placeholders": {
+      "table": {
+        "type": "String"
+      }
+    }
+  },
+  "posTableGuests": "Table {table} · {count} guests",
+  "@posTableGuests": {
+    "placeholders": {
+      "table": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "posNoTables": "No open tables. Start one when guests sit down.",
+  "posTabItems": "{count, plural, =1{1 item} other{{count} items}}",
+  "@posTabItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "posSendToKitchen": "Send to kitchen",
+  "posSentToKitchen": "Sent to the kitchen",
+  "posNothingNew": "Nothing new for the kitchen.",
+  "posSaveTab": "Save table",
+  "posTabSaved": "Table saved",
+  "posCloseTab": "Close table",
+  "posCloseTabBody": "The table's order is cleared without a sale.",
+  "posTabsNeedInternet": "Tables need the internet.",
+  "posKitchenPrinters": "Kitchen printers",
+  "posKitchenPrintersBody": "Each printer gets the items of its categories when an order goes to the kitchen. Pick none to send it everything.",
+  "posAddKitchenPrinter": "Add a kitchen printer",
+  "posKitchenName": "Name, e.g. Grill or Bar",
+  "posAllCategories": "Every category",
+  "posKitchenTicket": "KITCHEN",
+  "posKitchenAdded": "ADDED",
+  "posKitchenUnreachable": "Couldn't print to {name}.",
+  "@posKitchenUnreachable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "loadErrorOfflineTitle": "You're offline",
+  "loadErrorOfflineBody": "Check your internet connection and try again.",
+  "loadErrorFailedTitle": "Something went wrong",
+  "loadErrorFailedBody": "We couldn't load this. Please try again in a moment.",
+  "loadErrorInlineTitle": "Couldn't load this",
+  "loadErrorInlineOfflineBody": "Check your connection.",
+  "loadErrorInlineFailedBody": "Please try again.",
+  "loadErrorMore": "Couldn't load more",
+  "loadErrorRetry": "Retry",
+  "loadErrorTryAgain": "Try again"
+}
