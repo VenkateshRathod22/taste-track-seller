@@ -58,6 +58,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "414180735356-pbstd2rkqhiv25snc46asf2v3s8r189p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.marts.seller",
+            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
+          }
+        },
+        {
           "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
           "client_type": 3
         }

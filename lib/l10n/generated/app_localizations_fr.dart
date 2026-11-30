@@ -9,7 +9,7 @@ class AppLocalizationsFr extends AppLocalizations {
   AppLocalizationsFr([String locale = 'fr']) : super(locale);
 
   @override
-  String get appTitle => 'RapidMart Vendeur';
+  String get appTitle => 'Taste Track Vendeur';
 
   @override
   String get commonCancel => 'Annuler';
@@ -3404,7 +3404,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get posAddCustomerBody =>
-      'Sa vente apparaît dans ses commandes RapidMart';
+      'Sa vente apparaît dans ses commandes Taste Track';
 
   @override
   String get posPhoneHint => 'Numéro de téléphone';
@@ -3768,7 +3768,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get posTestPrint => 'Impression de test';
 
   @override
-  String get posTestPrintBody => 'RapidMart POS\nImprimante connectée';
+  String get posTestPrintBody => 'Taste Track POS\nImprimante connectée';
 
   @override
   String get posPrinterHelp =>
@@ -3848,7 +3848,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get storePickupInstructionsHint => 'Où retirer, p. ex. comptoir 2';
 
   @override
-  String get posScanPass => 'Scannez son code RapidMart';
+  String get posScanPass => 'Scannez son code Taste Track';
 
   @override
   String get posPassExpired =>
@@ -3869,7 +3869,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String posFromWallet(String amount) {
-    return '$amount depuis son portefeuille RapidMart';
+    return '$amount depuis son portefeuille Taste Track';
   }
 
   @override

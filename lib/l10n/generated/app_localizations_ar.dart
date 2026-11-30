@@ -3415,7 +3415,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get posAddCustomer => 'إضافة عميل';
 
   @override
-  String get posAddCustomerBody => 'ستظهر عمليته ضمن طلباته في RapidMart';
+  String get posAddCustomerBody => 'ستظهر عمليته ضمن طلباته في Taste Track';
 
   @override
   String get posPhoneHint => 'رقم الهاتف';
@@ -3784,7 +3784,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get posTestPrint => 'طباعة تجريبية';
 
   @override
-  String get posTestPrintBody => 'RapidMart POS\nالطابعة متصلة';
+  String get posTestPrintBody => 'Taste Track POS\nالطابعة متصلة';
 
   @override
   String get posPrinterHelp =>
@@ -3862,7 +3862,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get storePickupInstructionsHint => 'مكان الاستلام، مثل: الكاشير 2';
 
   @override
-  String get posScanPass => 'امسح رمز RapidMart الخاص بالعميل';
+  String get posScanPass => 'امسح رمز Taste Track الخاص بالعميل';
 
   @override
   String get posPassExpired =>
@@ -3883,7 +3883,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String posFromWallet(String amount) {
-    return '$amount من محفظة RapidMart الخاصة بالعميل';
+    return '$amount من محفظة Taste Track الخاصة بالعميل';
   }
 
   @override

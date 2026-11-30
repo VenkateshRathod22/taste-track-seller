@@ -9,7 +9,7 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appTitle => 'RapidMart Satıcı';
+  String get appTitle => 'Taste Track Satıcı';
 
   @override
   String get commonCancel => 'İptal';
@@ -3370,7 +3370,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get posAddCustomer => 'Müşteri ekle';
 
   @override
-  String get posAddCustomerBody => 'Satışı, RapidMart siparişlerinde görünür';
+  String get posAddCustomerBody => 'Satışı, Taste Track siparişlerinde görünür';
 
   @override
   String get posPhoneHint => 'Telefon numarası';
@@ -3733,7 +3733,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get posTestPrint => 'Deneme çıktısı';
 
   @override
-  String get posTestPrintBody => 'RapidMart POS\nYazıcı bağlandı';
+  String get posTestPrintBody => 'Taste Track POS\nYazıcı bağlandı';
 
   @override
   String get posPrinterHelp =>
@@ -3811,7 +3811,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storePickupInstructionsHint => 'Nereden alınacak, ör. kasa 2';
 
   @override
-  String get posScanPass => 'RapidMart kodunu tarayın';
+  String get posScanPass => 'Taste Track kodunu tarayın';
 
   @override
   String get posPassExpired =>
@@ -3832,7 +3832,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String posFromWallet(String amount) {
-    return 'RapidMart cüzdanından $amount';
+    return 'Taste Track cüzdanından $amount';
   }
 
   @override

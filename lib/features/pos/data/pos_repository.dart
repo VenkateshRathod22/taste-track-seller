@@ -238,7 +238,7 @@ class PosRepository {
     }
   }
 
-  /// The customer's RapidMart pass (QR from their app). Null when expired.
+  /// The customer's Taste Track pass (QR from their app). Null when expired.
   Future<PosCustomer?> readPass(String code) async {
     try {
       final data = _data(await _api.post('/api/seller/pos/customers/pass',

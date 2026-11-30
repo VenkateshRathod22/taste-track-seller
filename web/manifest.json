@@ -1,11 +1,11 @@
 {
-    "name": "RapidMart Seller",
-    "short_name": "RapidMart Seller",
+    "name": "Taste Track Seller",
+    "short_name": "Taste Track Seller",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0E1B15",
     "theme_color": "#0E1B15",
-    "description": "Manage your RapidMart storefront — listings, orders, earnings and AI demand insights.",
+    "description": "Manage your Taste Track storefront — listings, orders, earnings and AI demand insights.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

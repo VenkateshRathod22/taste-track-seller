@@ -570,7 +570,7 @@ class PosCustomer {
   final String name;
   final String token;
 
-  /// The RapidMart pass they showed; null when found by phone.
+  /// The Taste Track pass they showed; null when found by phone.
   final String? pass;
 
   /// What the till may take from their wallet (pass only).

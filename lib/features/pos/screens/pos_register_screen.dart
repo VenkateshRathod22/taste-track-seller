@@ -32,7 +32,7 @@ class PosRegisterScreen extends StatelessWidget {
 
   Future<void> addByCode(BuildContext context, String code) async {
     final t = context.l10n;
-    // A customer's RapidMart pass, scanned like any barcode.
+    // A customer's Taste Track pass, scanned like any barcode.
     final pass = posPassCode(code);
     if (pass != null) {
       try {

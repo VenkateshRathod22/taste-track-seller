@@ -678,7 +678,7 @@ class _PosCustomerSheetState extends State<PosCustomerSheet> {
     super.dispose();
   }
 
-  /// The customer's RapidMart pass: scanned from their app's QR.
+  /// The customer's Taste Track pass: scanned from their app's QR.
   Future<void> _scanPass() async {
     final code = await showPosSheet<String>(context, const PosScannerSheet());
     if (code == null || !mounted) return;
@@ -768,7 +768,7 @@ class _PosCustomerSheetState extends State<PosCustomerSheet> {
   }
 }
 
-/// The code inside a customer's RapidMart pass QR (`rapidmart-pass:CODE`);
+/// The code inside a customer's Taste Track pass QR (`rapidmart-pass:CODE`);
 /// null when [scanned] isn't one.
 String? posPassCode(String scanned) {
   const prefix = 'rapidmart-pass:';

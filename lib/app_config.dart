@@ -1,8 +1,8 @@
-/// Settings for the RapidMart seller app — edit these before you build it for
+/// Settings for the Taste Track seller app — edit these before you build it for
 /// your phones or the stores (documentation: Mobile apps → Connect the apps
 /// to your server).
 abstract final class AppConfig {
-  /// Your RapidMart server: the address of your website and admin, with
+  /// Your Taste Track server: the address of your website and admin, with
   /// https:// and no trailing slash, e.g. 'https://yourdomain.com'.
   ///
   /// Left empty, the app uses a server running on this computer

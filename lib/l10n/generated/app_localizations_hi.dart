@@ -3373,7 +3373,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get posAddCustomerBody =>
-      'उनकी बिक्री उनके RapidMart ऑर्डर में दिखेगी';
+      'उनकी बिक्री उनके Taste Track ऑर्डर में दिखेगी';
 
   @override
   String get posPhoneHint => 'फ़ोन नंबर';
@@ -3736,7 +3736,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get posTestPrint => 'टेस्ट प्रिंट';
 
   @override
-  String get posTestPrintBody => 'RapidMart POS\nप्रिंटर जुड़ गया';
+  String get posTestPrintBody => 'Taste Track POS\nप्रिंटर जुड़ गया';
 
   @override
   String get posPrinterHelp =>
@@ -3814,7 +3814,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get storePickupInstructionsHint => 'कहाँ से लेना है, जैसे काउंटर 2';
 
   @override
-  String get posScanPass => 'उनका RapidMart कोड स्कैन करें';
+  String get posScanPass => 'उनका Taste Track कोड स्कैन करें';
 
   @override
   String get posPassExpired =>
@@ -3835,7 +3835,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String posFromWallet(String amount) {
-    return 'उनके RapidMart वॉलेट से $amount';
+    return 'उनके Taste Track वॉलेट से $amount';
   }
 
   @override

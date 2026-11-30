@@ -126,7 +126,7 @@ class AppBranding {
   });
 
   /// Only until the first bootstrap response is cached.
-  static const defaultSiteTitle = 'RapidMart';
+  static const defaultSiteTitle = 'Taste Track';
 
   final String siteTitle;
   final String? supportEmail;

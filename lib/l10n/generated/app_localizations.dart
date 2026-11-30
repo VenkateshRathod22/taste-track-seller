@@ -111,7 +111,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'RapidMart Seller'**
+  /// **'Taste Track Seller'**
   String get appTitle;
 
   /// No description provided for @commonCancel.
@@ -5865,7 +5865,7 @@ abstract class AppLocalizations {
   /// No description provided for @posAddCustomerBody.
   ///
   /// In en, this message translates to:
-  /// **'Their sale shows in their RapidMart orders'**
+  /// **'Their sale shows in their Taste Track orders'**
   String get posAddCustomerBody;
 
   /// No description provided for @posPhoneHint.
@@ -6513,7 +6513,7 @@ abstract class AppLocalizations {
   /// No description provided for @posTestPrintBody.
   ///
   /// In en, this message translates to:
-  /// **'RapidMart POS\nPrinter connected'**
+  /// **'Taste Track POS\nPrinter connected'**
   String get posTestPrintBody;
 
   /// No description provided for @posPrinterHelp.
@@ -6651,7 +6651,7 @@ abstract class AppLocalizations {
   /// No description provided for @posScanPass.
   ///
   /// In en, this message translates to:
-  /// **'Scan their RapidMart code'**
+  /// **'Scan their Taste Track code'**
   String get posScanPass;
 
   /// No description provided for @posPassExpired.
@@ -6681,7 +6681,7 @@ abstract class AppLocalizations {
   /// No description provided for @posFromWallet.
   ///
   /// In en, this message translates to:
-  /// **'{amount} from their RapidMart wallet'**
+  /// **'{amount} from their Taste Track wallet'**
   String posFromWallet(String amount);
 
   /// No description provided for @posRefundToWallet.
