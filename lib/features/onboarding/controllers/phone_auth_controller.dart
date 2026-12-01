@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:developer';
 
 import 'package:circle_flags/circle_flags.dart';
 import 'package:country_picker/country_picker.dart';
@@ -226,6 +227,7 @@ class PhoneAuthController extends GetxController {
       return;
     }
 
+    log("----Call  verifyOtp ---");
     isLoading.value = true;
     errorMessage.value = '';
     infoMessage.value = '';

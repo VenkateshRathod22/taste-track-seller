@@ -1,4 +1,4 @@
-package com.app.marts.seller
+package com.myfoozzybusiness
 
 import android.annotation.SuppressLint
 import android.app.NotificationManager
