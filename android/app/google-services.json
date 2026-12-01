@@ -7,17 +7,17 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:414180735356:android:8db112ec4bce9c34080cf9",
+        "mobilesdk_app_id": "1:414180735356:android:0deb0517b608690a080cf9",
         "android_client_info": {
-          "package_name": "com.app.marts"
+          "package_name": "com.app.tracks"
         }
       },
       "oauth_client": [
         {
-          "client_id": "414180735356-qj322pba4c1tokg1ujfvcai7417ad5lj.apps.googleusercontent.com",
+          "client_id": "414180735356-skve96a54qaj9kge6jmhb04t1tfjh23r.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.app.marts",
+            "package_name": "com.app.tracks",
             "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
           }
         },
@@ -95,17 +95,17 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:414180735356:android:122648b7aa1f5b39080cf9",
+        "mobilesdk_app_id": "1:414180735356:android:5d9969b3fb6240ab080cf9",
         "android_client_info": {
-          "package_name": "com.myfoozzybusiness"
+          "package_name": "com.feeleducation.staff"
         }
       },
       "oauth_client": [
         {
-          "client_id": "414180735356-6spj1imefbs17habbbrgu3kfbilq9665.apps.googleusercontent.com",
+          "client_id": "414180735356-1484odbm11l5a14fvsobpjb1l6qrm5jb.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.myfoozzybusiness",
+            "package_name": "com.feeleducation.staff",
             "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
           }
         },
