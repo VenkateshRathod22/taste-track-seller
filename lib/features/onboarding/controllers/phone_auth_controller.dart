@@ -28,7 +28,7 @@ class PhoneAuthController extends GetxController {
   final phoneMasked = ''.obs;
   final resendSeconds = 0.obs;
   late final Rx<Country> selectedCountry =
-      (Country.tryParse(_marketCountry) ?? Country.parse('US')).obs;
+      (Country.tryParse(_marketCountry) ?? Country.parse('IN')).obs;
 
   PhoneVerificationSession? _session;
   Timer? _resendTimer;
