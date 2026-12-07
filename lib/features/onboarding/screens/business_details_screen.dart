@@ -104,12 +104,61 @@ class BusinessDetailsScreen extends GetView<BusinessDetailsController> {
                           ),
                         ),
                       ),
-                      SellerField(
-                        label: l10n.onbPickupAddress,
-                        child: AddressPickerField(
-                          picker: controller.address,
-                          hint: l10n.onbAddressHint,
-                        ),
+                      //* Pickup address
+                      Row(
+                        crossAxisAlignment: CrossAxisAlignment.center,
+                        children: [
+                          Expanded(
+                            child: SellerField(
+                              label: l10n.onbPickupAddress,
+                              child: AddressPickerField(
+                                picker: controller.address,
+                                hint: l10n.onbAddressHint,
+                              ),
+                            ),
+                          ),
+
+                          //* current location button
+
+                          Obx(
+                            () => Padding(
+                              padding: const EdgeInsets.only(right: 16, top: 4),
+                              child: SizedBox(
+                                height: 42,
+                                width: 42,
+                                child: IconButton(
+                                  tooltip: 'Use current location',
+                                  onPressed: controller.isGettingLocation.value
+                                      ? null
+                                      : controller.useCurrentLocation,
+                                  style: IconButton.styleFrom(
+                                    backgroundColor: SellerColors.primarySoft,
+                                    foregroundColor: SellerColors.primary,
+                                    shape: CircleBorder(
+                                      side: BorderSide(
+                                        color: SellerColors.primary,
+                                        width: 1.5,
+                                      ),
+                                    ),
+                                  ),
+                                  icon: controller.isGettingLocation.value
+                                      ? SizedBox(
+                                          height: 20,
+                                          width: 20,
+                                          child: CircularProgressIndicator(
+                                            strokeWidth: 2,
+                                            color: SellerColors.primary,
+                                          ),
+                                        )
+                                      : Icon(
+                                          PhosphorIconsRegular.crosshair,
+                                          color: SellerColors.primary,
+                                        ),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                       SellerField(
                         label: l10n.onbShortBio,
