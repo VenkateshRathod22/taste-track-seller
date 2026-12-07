@@ -3,23 +3,23 @@
 <plist version="1.0">
 <dict>
 	<key>CLIENT_ID</key>
-	<string>414180735356-tlfov4jbs36jjfigfn28dvqom09ddfrp.apps.googleusercontent.com</string>
+	<string>456916389431-5vd435k2igd9s4nqo9a0o3pg3m150lhf.apps.googleusercontent.com</string>
 	<key>REVERSED_CLIENT_ID</key>
-	<string>com.googleusercontent.apps.414180735356-tlfov4jbs36jjfigfn28dvqom09ddfrp</string>
+	<string>com.googleusercontent.apps.456916389431-5vd435k2igd9s4nqo9a0o3pg3m150lhf</string>
 	<key>ANDROID_CLIENT_ID</key>
-	<string>414180735356-qj322pba4c1tokg1ujfvcai7417ad5lj.apps.googleusercontent.com</string>
+	<string>456916389431-8pubhr18muup9j0ppsl72acepltv7p8r.apps.googleusercontent.com</string>
 	<key>API_KEY</key>
-	<string>AIzaSyDi36kIW9h_dETlz9lUFFg-0B6fGMg5eIw</string>
+	<string>AIzaSyC7X3ZfO1OtZCVTF841DWLuaGqibOHcJsA</string>
 	<key>GCM_SENDER_ID</key>
-	<string>414180735356</string>
+	<string>456916389431</string>
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.app.marts.seller</string>
+	<string>com.feeleducation.staff</string>
 	<key>PROJECT_ID</key>
-	<string>exb5c53</string>
+	<string>track969696</string>
 	<key>STORAGE_BUCKET</key>
-	<string>exb5c53.firebasestorage.app</string>
+	<string>track969696.firebasestorage.app</string>
 	<key>IS_ADS_ENABLED</key>
 	<false></false>
 	<key>IS_ANALYTICS_ENABLED</key>
@@ -31,6 +31,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:414180735356:ios:d8a0724bee78ed12080cf9</string>
+	<string>1:456916389431:ios:a2bad8146c9c834214f9b2</string>
 </dict>
 </plist>

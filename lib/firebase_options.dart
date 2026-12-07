@@ -57,13 +57,13 @@ class DefaultFirebaseOptions {
     storageBucket: 'track969696.firebasestorage.app',
   );
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDi36kIW9h_dETlz9lUFFg-0B6fGMg5eIw',
-    appId: '1:414180735356:ios:d8a0724bee78ed12080cf9',
-    messagingSenderId: '414180735356',
-    projectId: 'exb5c53',
-    storageBucket: 'exb5c53.firebasestorage.app',
-    androidClientId: '414180735356-qj322pba4c1tokg1ujfvcai7417ad5lj.apps.googleusercontent.com',
-    iosClientId: '414180735356-tlfov4jbs36jjfigfn28dvqom09ddfrp.apps.googleusercontent.com',
-    iosBundleId: 'com.app.marts.seller',
+    apiKey: 'AIzaSyC7X3ZfO1OtZCVTF841DWLuaGqibOHcJsA',
+    appId: '1:456916389431:ios:a2bad8146c9c834214f9b2',
+    messagingSenderId: '456916389431',
+    projectId: 'track969696',
+    storageBucket: 'track969696.firebasestorage.app',
+    androidClientId: '456916389431-8pubhr18muup9j0ppsl72acepltv7p8r.apps.googleusercontent.com',
+    iosClientId: '456916389431-5vd435k2igd9s4nqo9a0o3pg3m150lhf.apps.googleusercontent.com',
+    iosBundleId: 'com.feeleducation.staff',
   );
 }
