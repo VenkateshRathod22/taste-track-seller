@@ -45,4 +45,31 @@ class PlacesRepository {
     return ResolvedPlace.fromJson(
         Map<String, dynamic>.from(response['data'] as Map));
   }
+
+//* call api sent current location to address
+  Future<ResolvedPlace> reverseGeocode({
+    required double lat,
+    required double lng,
+  }) async {
+    final response = await _api.get(
+      '/api/geocode/reverse',
+      auth: true,
+      query: {
+        'lat': lat.toString(),
+        'lng': lng.toString(),
+      },
+    );
+
+    final data = response['data'];
+
+    if (data is! Map) {
+      throw const FormatException(
+        'Invalid reverse geocoding response',
+      );
+    }
+
+    return ResolvedPlace.fromJson(
+      Map<String, dynamic>.from(data),
+    );
+  }
 }

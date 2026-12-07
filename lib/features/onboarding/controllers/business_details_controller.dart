@@ -5,7 +5,6 @@ import 'package:get/get.dart';
 import 'dart:async';
 
 import 'package:geolocator/geolocator.dart';
-import 'package:geocoding/geocoding.dart';
 
 import '../../../core/auth/auth_repository.dart';
 import '../../../core/i18n/l10n.dart';
@@ -126,7 +125,6 @@ class BusinessDetailsController extends GetxController {
   final currentLocationText = ''.obs;
   final currentLatitude = RxnDouble();
   final currentLongitude = RxnDouble();
-  final Geocoding _geocoding = Geocoding();
 
   Future<void> useCurrentLocation() async {
     if (isGettingLocation.value) return;
@@ -135,7 +133,7 @@ class BusinessDetailsController extends GetxController {
     errorMessage.value = '';
 
     try {
-      // 1. Check whether location services are enabled.
+      // 1. Check whether GPS is enabled.
       final serviceEnabled = await Geolocator.isLocationServiceEnabled();
 
       if (!serviceEnabled) {
@@ -167,7 +165,7 @@ class BusinessDetailsController extends GetxController {
         return;
       }
 
-      // 3. Get current coordinates.
+      // 3. Get current GPS coordinates.
       final Position position = await Geolocator.getCurrentPosition(
         locationSettings: const LocationSettings(
           accuracy: LocationAccuracy.high,
@@ -178,49 +176,31 @@ class BusinessDetailsController extends GetxController {
       currentLatitude.value = position.latitude;
       currentLongitude.value = position.longitude;
 
-      // 4. Convert coordinates into a readable address.
-      final placemarks = await _geocoding.placemarkFromCoordinates(
-        position.latitude,
-        position.longitude,
+      log(
+        'Latitude: ${position.latitude}, '
+        'Longitude: ${position.longitude}',
       );
 
-      log("latitude : - ${position.latitude},  longitude :- ${position.longitude}");
+      // 4. Call backend reverse-geocoding API.
+      await address.setFromCoordinates(
+        lat: position.latitude,
+        lng: position.longitude,
+      );
 
-      if (placemarks.isEmpty) {
-        errorMessage.value =
-            'Unable to identify your address. Please select it manually.';
-        return;
-      }
+      // 5. Update current location text.
+      currentLocationText.value = address.text.text;
 
-      final place = placemarks.first;
-
-// Log individual fields if you need to inspect the geocoder response.
-      log('Street: ${place.street}');
-
-// Split the complete street address into parts.
-      final addressParts = (place.street ?? '')
-          .split(',')
-          .map((part) => part.trim())
-          .where((part) =>
-              part.isNotEmpty && part.toLowerCase() != 'ashtvinayak nagar')
-          .toList();
-
-// Do not append subLocality again because street already contains it.
-      final formattedAddress = addressParts.join(', ');
-
-      currentLocationText.value = formattedAddress;
-
-      log('--- Address ------ $formattedAddress');
-
-      // 6. Update your existing AddressPicker here.
-      //
-      // Need the AddressPicker class API to connect this correctly.
-      // It must receive the formatted address and GPS coordinates.
+      log('Resolved Address: ${address.text.text}');
     } on TimeoutException {
       errorMessage.value = 'Location request timed out. Please try again.';
-    } catch (e) {
-      errorMessage.value = 'Unable to get current location. Please try again.';
-      debugPrint('Current location error: $e');
+    } catch (e, stackTrace) {
+      errorMessage.value =
+          'Unable to get your current address. Please try again.';
+
+      log(
+        'Current location error: $e',
+        stackTrace: stackTrace,
+      );
     } finally {
       isGettingLocation.value = false;
     }

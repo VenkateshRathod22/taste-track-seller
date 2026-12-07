@@ -170,6 +170,53 @@ class AddressPicker {
     }
   }
 
+//* for
+  Future<void> setFromCoordinates({
+    required double lat,
+    required double lng,
+  }) async {
+    // Cancel any pending autocomplete request.
+    _debounce?.cancel();
+
+    final place = await _places.reverseGeocode(
+      lat: lat,
+      lng: lng,
+    );
+
+    // Populate the structured address directly.
+    _line1 = place.line1;
+    _line2 = place.line2;
+    _city = place.city;
+    _state = place.state;
+    _postalCode = place.postalCode;
+    _country = place.country;
+
+    _lat = place.lat;
+    _lng = place.lng;
+
+    // Prevent the text listener from calling autocomplete.
+    _suppress = true;
+
+    try {
+      text.text = place.formattedAddress.isNotEmpty
+          ? place.formattedAddress
+          : [place.line1, place.city].where((e) => e.isNotEmpty).join(', ');
+
+      text.selection = TextSelection.collapsed(
+        offset: text.text.length,
+      );
+    } finally {
+      _suppress = false;
+    }
+
+    suggestions.clear();
+    showSuggestions.value = false;
+    error.value = '';
+
+    // Resolve the delivery zone using GPS coordinates.
+    _checkZone();
+  }
+
   void clearSuggestions() {
     showSuggestions.value = false;
     suggestions.clear();
