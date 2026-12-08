@@ -1,7 +1,7 @@
 name: rapidmart_seller
 description: RapidMart Seller app — Snap to List AI listings, product management, orders, earnings and AI demand insights.
 publish_to: "none"
-version: 1.0.3+17
+version: 1.0.4+18
 
 environment:
   sdk: ">=3.3.0 <4.0.0"

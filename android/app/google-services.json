@@ -150,6 +150,14 @@
           }
         },
         {
+          "client_id": "456916389431-mp4nn467v6tamtccbk5pub3ihgh03377.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.feeleducation.staff",
+            "certificate_hash": "ae63601987146087368dd5fb1b75da46b6459291"
+          }
+        },
+        {
           "client_id": "456916389431-rretkip5jo01lq9lfgfk7su3ibrgasno.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
