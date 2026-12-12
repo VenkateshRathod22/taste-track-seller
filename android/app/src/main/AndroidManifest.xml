@@ -26,7 +26,7 @@
          app from battery optimisation, so Doze doesn't delay order pushes. -->
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
     <application
-        android:label="Track Saler"
+        android:label="Track Seller"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
