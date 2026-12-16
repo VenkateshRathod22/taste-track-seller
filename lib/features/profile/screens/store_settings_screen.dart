@@ -1,7 +1,10 @@
+import 'dart:async';
+import 'dart:developer';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:geolocator/geolocator.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:phosphor_icons/phosphor_icons.dart';
@@ -228,6 +231,93 @@ class StoreSettingsController extends GetxController {
       isCancellingZone.value = false;
     }
   }
+  //* For get current location
+
+  final RxBool isGettingLocation = false.obs;
+
+  final currentLocationText = ''.obs;
+  final currentLatitude = RxnDouble();
+  final currentLongitude = RxnDouble();
+
+  Future<void> useCurrentLocation() async {
+    if (isGettingLocation.value) return;
+
+    isGettingLocation.value = true;
+    errorMessage.value = '';
+
+    try {
+      // 1. Check whether GPS is enabled.
+      final serviceEnabled = await Geolocator.isLocationServiceEnabled();
+
+      if (!serviceEnabled) {
+        errorMessage.value =
+            'Please enable GPS/location services on your device.';
+
+        await Geolocator.openLocationSettings();
+        return;
+      }
+
+      // 2. Check location permission.
+      LocationPermission permission = await Geolocator.checkPermission();
+
+      if (permission == LocationPermission.denied) {
+        permission = await Geolocator.requestPermission();
+      }
+
+      if (permission == LocationPermission.denied) {
+        errorMessage.value =
+            'Location permission denied. Please allow location access.';
+        return;
+      }
+
+      if (permission == LocationPermission.deniedForever) {
+        errorMessage.value =
+            'Location permission permanently denied. Enable it in app settings.';
+
+        await Geolocator.openAppSettings();
+        return;
+      }
+
+      // 3. Get current GPS coordinates.
+      final Position position = await Geolocator.getCurrentPosition(
+        locationSettings: const LocationSettings(
+          accuracy: LocationAccuracy.high,
+          timeLimit: Duration(seconds: 20),
+        ),
+      );
+
+      currentLatitude.value = position.latitude;
+      currentLongitude.value = position.longitude;
+
+      log(
+        'Latitude: ${position.latitude}, '
+        'Longitude: ${position.longitude}',
+      );
+
+      // 4. Call backend reverse-geocoding API.
+      await address.setFromCoordinates(
+        lat: position.latitude,
+        lng: position.longitude,
+      );
+
+      // 5. Update current location text.
+      currentLocationText.value = address.text.text;
+
+      log('Resolved Address: ${address.text.text}');
+    } on TimeoutException {
+      errorMessage.value = 'Location request timed out. Please try again.';
+    } catch (e, stackTrace) {
+      errorMessage.value =
+          'Unable to get your current address. Please try again.';
+
+      log(
+        'Current location error: $e',
+        stackTrace: stackTrace,
+      );
+    } finally {
+      isGettingLocation.value = false;
+    }
+  }
 
   @override
   void onClose() {
@@ -408,7 +498,61 @@ class StoreSettingsScreen extends GetView<StoreSettingsController> {
         _label(t.onbPickupAddress),
         if (controller.pendingZoneChange.value?.isPending ?? false)
           _ZoneReviewCard(controller: controller),
-        AddressPickerField(picker: controller.address, hint: t.onbAddressHint),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Column(
+                children: [
+                  AddressPickerField(
+                    picker: controller.address,
+                    hint: t.onbAddressHint,
+                  ),
+                ],
+              ),
+            ),
+            //* current location button
+
+            Obx(
+              () => Padding(
+                padding: const EdgeInsets.only(right: 8, top: 4, left: 8),
+                child: SizedBox(
+                  height: 43,
+                  width: 43,
+                  child: IconButton(
+                    tooltip: 'Use current location',
+                    onPressed: controller.isGettingLocation.value
+                        ? null
+                        : controller.useCurrentLocation,
+                    style: IconButton.styleFrom(
+                      backgroundColor: SellerColors.primarySoft,
+                      foregroundColor: SellerColors.primary,
+                      shape: CircleBorder(
+                        side: BorderSide(
+                          color: SellerColors.primary,
+                          width: 1.5,
+                        ),
+                      ),
+                    ),
+                    icon: controller.isGettingLocation.value
+                        ? SizedBox(
+                            height: 20,
+                            width: 20,
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2,
+                              color: SellerColors.primary,
+                            ),
+                          )
+                        : Icon(
+                            PhosphorIconsRegular.crosshair,
+                            color: SellerColors.primary,
+                          ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
         const SizedBox(height: 12),
         _label(t.profDescription),
         TextField(
