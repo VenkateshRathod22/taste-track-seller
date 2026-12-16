@@ -458,7 +458,24 @@ class ProductEditController extends GetxController {
     }
     categoryId.value = product.categoryId;
     categoryName.value = product.categoryName;
+// Load the main product image.
     heroImageUrl.value = product.heroImageUrl;
+
+// Load remaining images into the five additional slots.
+    final heroUrl = heroImageUrl.value?.trim();
+
+    final additionalImages = product.images
+        .map((image) => image.url.trim())
+        .where((url) => url.isNotEmpty && url != heroUrl)
+        .toList(growable: false);
+
+    for (var i = 0; i < 5; i++) {
+      otherImageUrls[i] =
+          i < additionalImages.length ? additionalImages[i] : null;
+
+      otherImagePaths[i] = null;
+      otherImageUploading[i].value = false;
+    }
     for (final group in optionGroups) {
       group.dispose();
     }
@@ -677,6 +694,55 @@ class ProductEditController extends GetxController {
     ].any((v) => v != null);
   }
 
+  List<Map<String, dynamic>> _imagesPayload() {
+    final galleryUrls = <String>[];
+
+    // Collect uploaded additional image URLs.
+    for (final rawUrl in otherImageUrls) {
+      final url = rawUrl?.trim();
+
+      if (url == null || url.isEmpty || galleryUrls.contains(url)) {
+        continue;
+      }
+
+      galleryUrls.add(url);
+    }
+
+    // The selected cover image is the hero.
+    String? heroUrl = heroImageUrl.value?.trim();
+
+    if (heroUrl != null && heroUrl.isEmpty) {
+      heroUrl = null;
+    }
+
+    // When the cover is removed, promote the first gallery image.
+    if (heroUrl == null && galleryUrls.isNotEmpty) {
+      heroUrl = galleryUrls.first;
+    }
+
+    final allUrls = <String>[];
+
+    // Always place the hero image first.
+    if (heroUrl != null) {
+      allUrls.add(heroUrl);
+    }
+
+    // Append remaining gallery images.
+    for (final url in galleryUrls) {
+      if (!allUrls.contains(url)) {
+        allUrls.add(url);
+      }
+    }
+
+    return [
+      for (final url in allUrls)
+        {
+          'url': url,
+          'is_hero': url == heroUrl,
+        },
+    ];
+  }
+
   Future<void> save() async {
     if (isBusy) return;
     if (isUploading.value) {
@@ -741,6 +807,11 @@ class ProductEditController extends GetxController {
     isSaving.value = true;
     errorMessage.value = '';
     specsError.value = null;
+    final imagesPayload = _imagesPayload();
+
+// Get the exact hero URL used in the images array.
+    final heroUrlForPayload =
+        imagesPayload.isEmpty ? null : imagesPayload.first['url'] as String;
     final body = <String, dynamic>{
       if (specs.isNotEmpty && specsChanged) 'specs': specs,
       'title': title.text.trim(),
@@ -764,10 +835,9 @@ class ProductEditController extends GetxController {
       if (isPharmacy) 'requires_prescription': requiresPrescription.value,
       'tags': tags.text.trim().isEmpty ? <String>[] : tags.text.trim(),
       if (groupsChanged) 'option_groups': groupsPayload,
-      if (heroImageUrl.value != null)
-        'hero_image_url': heroImageUrl.value
-      else if (_heroRemoved && !isNew.value)
-        'hero_image_url': null,
+      // Send both fields in CREATE and UPDATE.
+      'hero_image_url': heroUrlForPayload,
+      'images': imagesPayload,
     };
 
     try {

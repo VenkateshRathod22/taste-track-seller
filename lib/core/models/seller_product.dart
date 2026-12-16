@@ -3,6 +3,23 @@ import '../money/money.dart';
 
 enum SellerProductStatus { active, outOfStock, paused, draft }
 
+class SellerProductImage {
+  const SellerProductImage({
+    required this.url,
+    required this.isHero,
+  });
+
+  final String url;
+  final bool isHero;
+
+  factory SellerProductImage.fromJson(Map<String, dynamic> json) {
+    return SellerProductImage(
+      url: json['url']?.toString() ?? '',
+      isHero: json['is_hero'] == true,
+    );
+  }
+}
+
 class SellerProductOption {
   const SellerProductOption({
     this.id,
@@ -143,6 +160,7 @@ class SellerProduct {
     this.availableAgainAt,
     this.description,
     this.heroImageUrl,
+    this.images = const [], // ADD THIS
     this.categoryId,
     this.categoryName,
     this.ai = false,
@@ -186,6 +204,9 @@ class SellerProduct {
   final DateTime? availableAgainAt;
   final String? description;
   final String? heroImageUrl;
+
+  /// All product images returned by the API.
+  final List<SellerProductImage> images;
   final int? categoryId;
   final String? categoryName;
   final bool ai;
@@ -218,8 +239,9 @@ class SellerProduct {
       status == SellerProductStatus.outOfStock ||
       (status == SellerProductStatus.active && isOutOfStock);
 
-  bool get hasImage => heroImageUrl != null && heroImageUrl!.isNotEmpty;
-
+  bool get hasImage =>
+      (heroImageUrl != null && heroImageUrl!.isNotEmpty) ||
+      images.any((image) => image.url.isNotEmpty);
   static SellerProductStatus statusFrom(String raw) {
     return switch (raw) {
       'active' => SellerProductStatus.active,
@@ -239,6 +261,37 @@ class SellerProduct {
   factory SellerProduct.fromJson(Map<String, dynamic> json) {
     final category = json['category'];
     final groups = json['option_groups'];
+    final rawImages = json['images'];
+
+    final images = rawImages is List
+        ? rawImages
+            .whereType<Map>()
+            .map(
+              (item) => SellerProductImage.fromJson(
+                Map<String, dynamic>.from(item),
+              ),
+            )
+            .where((image) => image.url.trim().isNotEmpty)
+            .toList(growable: false)
+        : const <SellerProductImage>[];
+
+// Find the image marked as hero.
+    String? heroFromImages;
+
+    for (final image in images) {
+      if (image.isHero) {
+        heroFromImages = image.url;
+        break;
+      }
+    }
+
+// Prefer hero_image_url from the API.
+// Fall back to the marked hero image if it is unavailable.
+    final rawHeroUrl = json['hero_image_url']?.toString();
+
+    final resolvedHeroUrl = rawHeroUrl != null && rawHeroUrl.trim().isNotEmpty
+        ? rawHeroUrl
+        : heroFromImages ?? (images.isNotEmpty ? images.first.url : null);
     return SellerProduct(
       id: (json['id'] as num).toInt(),
       title: json['title'] as String? ?? '',
@@ -251,7 +304,8 @@ class SellerProduct {
           ? DateTime.tryParse(json['available_again_at'] as String)
           : null,
       description: json['description'] as String?,
-      heroImageUrl: json['hero_image_url'] as String?,
+      heroImageUrl: resolvedHeroUrl,
+      images: images,
       categoryId: (json['category_id'] as num?)?.toInt() ??
           (category is Map ? (category['id'] as num?)?.toInt() : null),
       categoryName: category is Map ? category['name'] as String? : null,
