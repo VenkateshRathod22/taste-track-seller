@@ -88,10 +88,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get prodEditProduct => 'प्रोडक्ट संपादित करें';
 
   @override
-  String get prodCoverImage => 'Cover image';
+  String get prodCoverImage => 'मुख्य फ़ोटो';
 
   @override
-  String get prodOtherImageSubTitle => 'Add up to 5 images.';
+  String get prodOtherImageSubTitle => 'अधिकतम 5 फ़ोटो जोड़ें।';
 
   @override
   String get prodFilterAll => 'सभी';
@@ -151,7 +151,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get prodAiBadge => 'AI';
 
   @override
-  String get prodStatusActive => 'सक्रिय';
+  String get prodStatusActive => 'Active';
 
   @override
   String get prodStatusPaused => 'रोका गया';
