@@ -513,11 +513,6 @@ class ProductEditScreen extends GetView<ProductEditController> {
     final pending = controller.pendingImagePath.value;
     final uploading = controller.isUploading.value;
     ImageProvider? coverImage;
-    ImageProvider? image1;
-    ImageProvider? image2;
-    ImageProvider? image3;
-    ImageProvider? image4;
-    ImageProvider? image5;
 
     if (pending != null) {
       coverImage = FileImage(File(pending));
