@@ -512,105 +512,245 @@ class ProductEditScreen extends GetView<ProductEditController> {
     final url = controller.heroImageUrl.value;
     final pending = controller.pendingImagePath.value;
     final uploading = controller.isUploading.value;
-    ImageProvider? image;
+    ImageProvider? coverImage;
+    ImageProvider? image1;
+    ImageProvider? image2;
+    ImageProvider? image3;
+    ImageProvider? image4;
+    ImageProvider? image5;
+
     if (pending != null) {
-      image = FileImage(File(pending));
+      coverImage = FileImage(File(pending));
+    } else if (url != null) {
+      coverImage = NetworkImage(mediaUrl(url)!);
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        GestureDetector(
+          onTap: uploading ? null : controller.pickImage,
+          child: Container(
+            height: 160,
+            clipBehavior: Clip.antiAlias,
+            decoration: BoxDecoration(
+              color: SellerColors.field,
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(color: SellerColors.border),
+            ),
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                if (coverImage != null)
+                  Image(
+                    image: coverImage,
+                    fit: BoxFit.cover,
+                    errorBuilder: (_, __, ___) => Center(
+                      child: PhosphorIcon(PhosphorIconsRegular.imageBroken,
+                          size: 28, color: SellerColors.muted),
+                    ),
+                  )
+                else
+                  Center(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        PhosphorIcon(
+                          PhosphorIconsRegular.camera,
+                          size: 28,
+                          color: SellerColors.muted,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          l.prodAddPhoto,
+                          style: sText(
+                            size: 13,
+                            weight: FontWeight.w600,
+                            color: SellerColors.muted,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                if (uploading)
+                  Container(
+                    color: _photoScrim,
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        SizedBox(
+                          width: 26,
+                          height: 26,
+                          child: CircularProgressIndicator(
+                            strokeWidth: 2.6,
+                            color: SellerColors.onPrimary,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        Text(
+                          l.prodUploadingPhoto,
+                          style: sText(
+                            size: 12.5,
+                            weight: FontWeight.w700,
+                            color: SellerColors.onPrimary,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+
+                // 3. CAMERA BUTTON - ALWAYS ON TOP
+                Align(
+                  alignment: AlignmentDirectional.topStart,
+                  child: Padding(
+                    padding: const EdgeInsets.all(10),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        _photoPill(
+                          label: l.prodCoverImage,
+                          icon: PhosphorIconsRegular.camera,
+                          onTap: () {},
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+
+                if (url != null)
+                  Align(
+                    alignment: AlignmentDirectional.bottomEnd,
+                    child: Padding(
+                      padding: const EdgeInsets.all(10),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          _photoPill(
+                            label: l.prodRemovePhoto,
+                            icon: PhosphorIconsRegular.trash,
+                            onTap: controller.removeImage,
+                          ),
+                          const SizedBox(width: 8),
+                          _photoPill(
+                            label: l.prodChangePhoto,
+                            icon: PhosphorIconsRegular.camera,
+                            onTap: controller.pickImage,
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(vertical: 12),
+          child: _label(l.prodOtherImageSubTitle),
+        ),
+        SizedBox(
+          height: 98,
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: Row(
+              children: [
+                for (int i = 0; i < 5; i++) ...[
+                  _otherImage(i, l),
+                  if (i != 4) const SizedBox(width: 10),
+                ],
+              ],
+            ),
+          ),
+        )
+      ],
+    );
+  }
+
+  Widget _otherImage(int index, AppLocalizations l) {
+    final uploading = controller.otherImageUploading[index].value;
+
+    final path = controller.otherImagePaths[index];
+    final url = controller.otherImageUrls[index];
+
+    ImageProvider? image;
+
+    if (path != null) {
+      image = FileImage(File(path));
     } else if (url != null) {
       image = NetworkImage(mediaUrl(url)!);
     }
 
-    return GestureDetector(
-      onTap: uploading ? null : controller.pickImage,
-      child: Container(
-        height: 160,
-        clipBehavior: Clip.antiAlias,
-        decoration: BoxDecoration(
-          color: SellerColors.field,
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: SellerColors.border),
-        ),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            if (image != null)
-              Image(
-                image: image,
-                fit: BoxFit.cover,
-                errorBuilder: (_, __, ___) => Center(
-                  child: PhosphorIcon(PhosphorIconsRegular.imageBroken,
-                      size: 28, color: SellerColors.muted),
-                ),
-              )
-            else
-              Center(
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    PhosphorIcon(
-                      PhosphorIconsRegular.camera,
+    return SizedBox(
+      width: 98,
+      height: 98,
+      child: GestureDetector(
+        onTap: uploading ? null : () => controller.pickOtherImage(index),
+        child: Container(
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(
+            color: SellerColors.field,
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(color: SellerColors.border),
+          ),
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              if (image != null)
+                Image(
+                  image: image,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, __, ___) => Center(
+                    child: PhosphorIcon(
+                      PhosphorIconsRegular.imageBroken,
                       size: 28,
                       color: SellerColors.muted,
                     ),
-                    const SizedBox(height: 8),
-                    Text(
-                      l.prodAddPhoto,
-                      style: sText(
-                        size: 13,
-                        weight: FontWeight.w600,
-                        color: SellerColors.muted,
-                      ),
-                    ),
-                  ],
+                  ),
+                )
+              else
+                Center(
+                  child: PhosphorIcon(
+                    PhosphorIconsRegular.plus,
+                    size: 28,
+                    color: SellerColors.muted,
+                  ),
                 ),
-              ),
-            if (uploading)
-              Container(
-                color: _photoScrim,
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    SizedBox(
-                      width: 26,
-                      height: 26,
+              if (uploading)
+                Container(
+                  color: _photoScrim,
+                  child: Center(
+                    child: SizedBox(
+                      width: 24,
+                      height: 24,
                       child: CircularProgressIndicator(
-                          strokeWidth: 2.6, color: SellerColors.onPrimary),
-                    ),
-                    const SizedBox(height: 10),
-                    Text(
-                      l.prodUploadingPhoto,
-                      style: sText(
-                        size: 12.5,
-                        weight: FontWeight.w700,
+                        strokeWidth: 2.5,
                         color: SellerColors.onPrimary,
                       ),
                     ),
-                  ],
-                ),
-              )
-            else if (url != null)
-              Align(
-                alignment: AlignmentDirectional.bottomEnd,
-                child: Padding(
-                  padding: const EdgeInsets.all(10),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      _photoPill(
-                        label: l.prodRemovePhoto,
-                        icon: PhosphorIconsRegular.trash,
-                        onTap: controller.removeImage,
-                      ),
-                      const SizedBox(width: 8),
-                      _photoPill(
-                        label: l.prodChangePhoto,
-                        icon: PhosphorIconsRegular.camera,
-                        onTap: controller.pickImage,
-                      ),
-                    ],
                   ),
                 ),
-              ),
-          ],
+              if (!uploading && image != null)
+                Positioned(
+                  top: 4,
+                  right: 4,
+                  child: GestureDetector(
+                    onTap: () => controller.removeOtherImage(index),
+                    child: Container(
+                      padding: const EdgeInsets.all(5),
+                      decoration: const BoxDecoration(
+                        color: _photoScrim,
+                        shape: BoxShape.circle,
+                      ),
+                      child: const PhosphorIcon(
+                        PhosphorIconsRegular.x,
+                        size: 13,
+                        color: Colors.white,
+                      ),
+                    ),
+                  ),
+                ),
+            ],
+          ),
         ),
       ),
     );

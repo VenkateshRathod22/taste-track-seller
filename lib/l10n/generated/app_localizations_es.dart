@@ -88,6 +88,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get prodEditProduct => 'Editar producto';
 
   @override
+  String get prodCoverImage => 'Cover image';
+
+  @override
+  String get prodOtherImageSubTitle => 'Add up to 5 images.';
+
+  @override
   String get prodFilterAll => 'Todos';
 
   @override

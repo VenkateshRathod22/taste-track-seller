@@ -26,6 +26,8 @@
   "prodSnapToList": "Snap to List",
   "prodAddProduct": "Add product",
   "prodEditProduct": "Edit product",
+  "prodCoverImage": "Cover image",
+  "prodOtherImageSubTitle": "Add up to 5 images.",
   "prodFilterAll": "All",
   "prodFilterActive": "Active",
   "prodFilterOut": "Out",

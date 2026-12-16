@@ -88,6 +88,12 @@ class AppLocalizationsUr extends AppLocalizations {
   String get prodEditProduct => 'پروڈکٹ میں ترمیم کریں';
 
   @override
+  String get prodCoverImage => 'Cover image';
+
+  @override
+  String get prodOtherImageSubTitle => 'Add up to 5 images.';
+
+  @override
   String get prodFilterAll => 'سب';
 
   @override

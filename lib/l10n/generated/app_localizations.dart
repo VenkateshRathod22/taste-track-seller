@@ -264,6 +264,18 @@ abstract class AppLocalizations {
   /// **'Edit product'**
   String get prodEditProduct;
 
+  /// No description provided for @prodCoverImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover image'**
+  String get prodCoverImage;
+
+  /// No description provided for @prodOtherImageSubTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add up to 5 images.'**
+  String get prodOtherImageSubTitle;
+
   /// No description provided for @prodFilterAll.
   ///
   /// In en, this message translates to:

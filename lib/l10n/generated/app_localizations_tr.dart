@@ -88,6 +88,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get prodEditProduct => 'Ürünü düzenle';
 
   @override
+  String get prodCoverImage => 'Cover image';
+
+  @override
+  String get prodOtherImageSubTitle => 'Add up to 5 images.';
+
+  @override
   String get prodFilterAll => 'Tümü';
 
   @override

@@ -287,7 +287,34 @@ class ProductEditController extends GetxController {
   final optionBusy = <int>{}.obs;
   bool _heroRemoved = false;
 
-  bool get isBusy => isSaving.value || isUploading.value || isDeleting.value;
+  bool get isBusy =>
+      isSaving.value ||
+      isUploading.value ||
+      isDeleting.value ||
+      otherImageUploading.any((e) => e.value);
+
+  // Additional product images (5 slots).
+  final otherImagePaths = <String?>[
+    null,
+    null,
+    null,
+    null,
+    null,
+  ].obs;
+
+  final otherImageUrls = <String?>[
+    null,
+    null,
+    null,
+    null,
+    null,
+  ].obs;
+
+// Independent loading state for each image.
+  final otherImageUploading = List.generate(
+    5,
+    (_) => false.obs,
+  );
 
   @override
   void onInit() {
@@ -306,6 +333,58 @@ class ProductEditController extends GetxController {
           : null;
       trackStock.value = module != 'food';
     }
+  }
+
+  Future<void> pickOtherImage(int index) async {
+    if (index < 0 || index >= 5 || otherImageUploading[index].value) {
+      return;
+    }
+
+    errorMessage.value = '';
+
+    XFile? file;
+
+    try {
+      file = await _picker.pickImage(
+        source: ImageSource.gallery,
+        maxWidth: 1600,
+        imageQuality: 85,
+      );
+    } catch (_) {
+      errorMessage.value = l10n.prodPhotoPickFailed;
+      return;
+    }
+
+    if (file == null) return;
+
+    // Show selected local image immediately.
+    otherImagePaths[index] = file.path;
+    otherImageUrls[index] = null;
+
+    // Only this image shows its loading indicator.
+    otherImageUploading[index].value = true;
+
+    try {
+      final url = await _uploads.upload(
+        file: File(file.path),
+        folder: 'product-images',
+      );
+
+      otherImageUrls[index] = url;
+      otherImagePaths[index] = null;
+    } catch (e) {
+      errorMessage.value =
+          e is ApiException ? e.message : l10n.prodPhotoUploadFailed;
+    } finally {
+      otherImageUploading[index].value = false;
+    }
+  }
+
+  void removeOtherImage(int index) {
+    if (otherImageUploading[index].value) return;
+
+    otherImagePaths[index] = null;
+    otherImageUrls[index] = null;
   }
 
   Future<void> _loadCategories() async {
